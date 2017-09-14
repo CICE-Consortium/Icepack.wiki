@@ -1,0 +1,25 @@
+Instructions for setting up standard tests (e.g. regression, restart) are in [README.test](https://github.com/CICE-Consortium/Icepack/blob/master/README.test)
+
+## Forcing Data
+
+The near surface data required for testing Icepack can be found at the following anonymous FTP site. The NetCDF and ASCII files provided contain downwelling longwave and shortwave fluxes, latent and sensible heat fluxes, precipitation rate, and near surface potential temperature and specific humidity. The metadata for these fields is contained in the NetCDF files and as a header in the ASCII files.
+
+_Beaufort Sea Column data:_
+These data are for a single point in the Beaufort Sea (70N, 220W). These contain 1 year of hourly forcing for the period of January 1, 2015 (00:00UTC) to December 31, 2015 (23:00UTC) from the [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset. 
+Data are available here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/icepack/
+
+
+To access these files from the command line instead of the URLS listed above:
+
+$ ftp ftp.cgd.ucar.edu
+
+$ Name: [anonymous]
+
+$ Password: [user's email address]
+
+$ cd /archive/Model-Data/CICE/
+
+The user can ftp the relevant files from these subdirectories.
+
+## Test results
+(links)
