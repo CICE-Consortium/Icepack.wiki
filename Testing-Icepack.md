@@ -10,7 +10,7 @@ These data are for a single point in the Beaufort Sea (70N, 220W). These contain
 Data are available here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/icepack/
 
 
-To access these files from the command line instead of the URLS listed above:
+To access these files from the command line instead of the URLs listed above:
 
 $ ftp ftp.cgd.ucar.edu
 
@@ -20,7 +20,7 @@ $ Password: [user's email address]
 
 $ cd /archive/Model-Data/CICE/
 
-The user can ftp the relevant files from these subdirectories.
+The use standard ftp commands to obtain the relevant files from these subdirectories.
 
 ## Test results
 (links)
