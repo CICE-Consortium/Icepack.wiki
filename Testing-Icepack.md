@@ -7,7 +7,7 @@ The near surface data required for testing Icepack at a single point can be foun
 _Beaufort Sea data:_
 
 These data are for a single point in the Beaufort Sea (70N, 220W). These contain 1 year of hourly forcing for the period of January 1, 2015 (00:00UTC) to December 31, 2015 (23:00UTC) from the [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset. 
-Data are available here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/icepack/
+Data are available here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz
 
 
 To access these files from the command line instead of the URLs listed above:
