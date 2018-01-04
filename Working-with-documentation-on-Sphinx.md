@@ -104,18 +104,19 @@ this resets the generated html to whatever it was on the remote
 ### Converting LaTeX to RST
 
 If you start from a LaTeX (*.tex) document you will need to convert this to the restructured
-text (*.rst) format that Sphinx requires. A handy tool to do this is pandoc, which you can 
-install quickly and run from the command line. See here: http://pandoc.org/getting-started.html
-The basic syntax is that at the command line you enter:
+text (*.rst) format that Sphinx requires. A handy tool to do this is [Pandoc](http://pandoc.org/getting-started.html), which you can install quickly and run from the command line.
+
+Once Pandoc is installed, the basic command line syntax to convert a file is:
+
 > pandoc NAMEIN.tex -f latex -t rst -s -ou NAMEOUT.rst
-From here you can just start editing the NAMEOUT.rst files directly for Sphinx. Note that this
-did a beautiful job of converting the text, equations, and many tables. However, equation
-numbering, section linking, references, figures, and some tables required more hands on care
+
+The NAMEOUT.rst file can be directly edited for Sphinx. Pandoc does a beautiful job of converting the text, equations, and many tables. However, equation numbering, section linking, references, figures, and some tables required more hands on care
 to be sure they render correctly. 
-- Note: pandoc requires that the .tex files be in utf-8 encoding. To easily do this open the *.tex
+
+Pandoc requires that the .tex files be in utf-8 encoding. To easily do this open the *.tex
 document in Emacs then do ctrl-x ctrl-m f and you will be prompted to enter encoding type. Just
 type in utf-8 and hit enter. Then save with ctrl-x ctrl-s . You are done and the document can be
-converted with panda.
+converted with pandoc.
 
 ### Converting RST to PDF
 
