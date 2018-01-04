@@ -51,7 +51,7 @@ The CICE-Consortium uses the following software to get successful Sphinx HTML bu
 
 You will need to use the conf.py file associated with the CICE-Consortium. This is found under /doc/source/conf.py and can be checked out of the repository. 
 
-To use linked references 
+To use linked references within the HTML you will need to have the sphinxcontrib-bibtex package as well as the zreferences.rst and master_list.bib files under /doc/source/ in the master repository. To add references, edit the master_list.bib file using the Articles and Books as examples for your addition. Please make sure to add a URL with the DOI. The list of references in master_list.bib is currently ordered sequentially from oldest to newest and alphabetically within a given year. Please continue this format when adding references. 
 
 ### Sphinx workflow
 
