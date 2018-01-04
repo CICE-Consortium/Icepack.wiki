@@ -38,10 +38,16 @@ Here are some basic resources for using RST files:
 Install Sphinx on your local machine. See [Sphinx](http://www.sphinx-doc.org/en/stable/) or [Installing Sphinx](http://www.sphinx-doc.org/en/stable/install.html) for details.
 
 The CICE-Consortium uses the following software to get successful Sphinx HTML builds including references:
-*python 2.7.11
 
+* python 2.7.11
 
-### Setting up Sphinx for the Consortium
+* Sphinx (1.6.3)
+
+* sphinx-rtd-theme (0.1.9)
+
+* sphinxcontrib-bibtex (0.3.5)
+
+* sphinxcontrib-websupport (1.0.1)
 
 You will need to use the conf.py file associated with the CICE-Consortium. This is found under /doc/source/conf.py and can be checked out of the repository. 
 
