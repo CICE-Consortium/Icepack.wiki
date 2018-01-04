@@ -139,35 +139,32 @@ Then search for the *.pdf document created.
 
 An orphan branch is a branch that has no history in common with the master repository off of which it was forked. For the CICE-Consortium, the purpose for this is that the HTML pages created by Sphinx will exist in the orphan branch while the source RST code used to create the HTML exists in the master repository. This way changes to the RST go into the evolving repository, but changes to the HTML are isolated to the orphan branch. This method avoids conflicts related to the HTML that aren’t always caught by GitHub merges and could cause the documentation to break.
 
-To create an orphan branch, you will need owner status for a repository. Steps to create orphan branch:
+Steps to create orphan branch:
 1. On GitHub website create personal fork of the repo you’re interested in
 2. On GitHub website from your fork, get link for the repository
 3. On local machine:
-  > $git clone URL
-  > $git branch --l
-  > $git checkout --orphan gh-pages  (this creates the orphan branch gh-pages from the master branch. The branch should initially have all documents from the master).
-  > $git rm -rf .  (removes everything in this repository. i.e. we are making it so their histories diverge)
-> git status .
-(check if all the files are gone)
-> git echo “Documentation link goes here” > README.md
-(it’s still nice to have a readme file)
-> git add README.md
-(this is all that will be in the branch)
-> git commit -m “Initial commit to create gh-pages branch of repo”
-> git remote --v
-(get list of remote repositories and links. Should show your personal fork as “origin”)
-> git push origin gh-pages
-(adds the orphan branch to your local fork but not the original repo from which you forked)
-> git remote add upstream URL
-(add the URL for the original repository as your “upstream” repository. Get this from Github website)
-> git remote --v
-(verify that you now have an upstream remote URL too)
-> git branch --l
-(verify you are on the gh-pages branch only so that these changes will be pushed)
-**** BE CAREFUL ****
-> git push upstream gh-pages
-(this pushes the gh-pages branch to the upstream repo. You may also want to try doing a pull request instead so that
-others have a chance to look at what you’ve done. I did it both ways, I’d prefer the pull request method for the future).
+
+> $git clone URL
+
+> $git branch --l
+
+> $git checkout --orphan gh-pages  (this creates the orphan branch gh-pages from the master branch. The branch should initially have all documents from the master).
+
+> $git remote add upstream URL  (add the URL for the original repository as your “upstream” repository. Get this from Github website)
+
+> $git rm -rf .  (removes everything in this repository. i.e. we are making it so their histories diverge)
+ 
+> $git status .   (check if all the files are gone)
+
+> $ git commit -m “Initial commit to create gh-pages branch of repo”
+
+> $git remote --v  (provides list of remote repositories and links. Should show your personal fork as “origin” and the original repository as "upstream")
+
+> $git push origin gh-pages  (adds the orphan branch, named gh-pages, to your local fork but not the original repo from which you forked)
+
+4. Once you've created the gh-pages branch on your personal fork do a pul request to incorporate the new branch into the master repository. This way someone else will review what you've done and make sure you don't delete an entire repository by accident. It is possible to push the gh-pages branch upstream if you have owner status. Be very careful if you do this.
+
+5. If you set up a new orphan branch you will need to set up Sphinx stuff for it in the master branch. 
 
 Now you have set up the orphan branch, but you need to build the Sphinx stuff for it:
 > git checkout master 
