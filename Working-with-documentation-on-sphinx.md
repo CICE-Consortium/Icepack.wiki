@@ -22,10 +22,10 @@ A PDF of the latest release documentation is available in the master branch at /
 
 ### Modifying RST files
 
-Open the RST file using a text editor and make the changes necessary. Note that from the documentation (see link above) there is a hyperlink called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
+Open the RST file using a text editor and make the changes necessary. Note that from the User's Guide documentation (see link above) there is a hyperlink called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
 
 Here are some basic resources for using RST files:
-* [RST Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
+* [RST Primer1] (http://www.sphinx-doc.org/en/stable/rest.html) and [RST Primer2] (http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
 * [RST Syntax] (https://wiki.typo3.org/ReST_Syntax)
 * [RST tables] (http://www.sphinx-doc.org/en/stable/rest.html#tables) - Note that tables can be tricky in Sphinx and we prefer using [comma separated tables] (http://docutils.sourceforge.net/docs/ref/rst/directives.html#csv-table) when possible.
 
@@ -33,13 +33,15 @@ Here are some basic resources for using RST files:
 
 ### Software required for Sphinx HTML generation
 
-* Install sphinx on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
+Install sphinx on your local machine. See [Sphinx](http://www.sphinx-doc.org/en/stable/) or [Installing Sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
-* [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
+### Setting up Sphinx for the Consortium
 
- 
+You will need to use the conf.py file associated with the CICE-Consortium. This is found under /doc/source/conf.py and can be checked out of the repository. 
 
-## Sphinx workflow
+To use linked references 
+
+### Sphinx workflow
 
 Here are the steps for working with the NCAR/CICE documentation:
 
@@ -91,7 +93,7 @@ this resets the generated html to whatever it was on the remote
       git commit -m "Update html"
       git push
 
-## Other
+## Other Tips and Tricks
 
 ### Converting LaTeX to RST
 
