@@ -137,18 +137,16 @@ Then search for the *.pdf document created.
 
 ### Creating an orphan branch
 
-An orphan branch is a branch that has no history in common with the master repository off of which it was forked. For the CICE-Consoritum, the purpose for this is that the HTML pages created by Sphinx will exist in the orphan branch while the source RST code used to create the HTML exists in the master repository. This way changes to the RST go into the evolving repository, but changes to the HTML are isolated to the orphan branch. This method avoids conflicts related to the HTML that aren’t always caught by GitHub merges and could cause the documentation to break.
+An orphan branch is a branch that has no history in common with the master repository off of which it was forked. For the CICE-Consortium, the purpose for this is that the HTML pages created by Sphinx will exist in the orphan branch while the source RST code used to create the HTML exists in the master repository. This way changes to the RST go into the evolving repository, but changes to the HTML are isolated to the orphan branch. This method avoids conflicts related to the HTML that aren’t always caught by GitHub merges and could cause the documentation to break.
 
 To create an orphan branch, you will need owner status for a repository. Steps to create orphan branch:
 1. On GitHub website create personal fork of the repo you’re interested in
 2. On GitHub website from your fork, get link for the repository
 3. On local machine:
-> git clone URL
-> git branch --l
-> git checkout --orphan gh-pages
-(creates the orphan branch gh-pages from master. Should have all documents in master to start)
-> git rm -rf .
-(removes everything in this repository. i.e. we are making it so their histories diverge)
+  > $git clone URL
+  > $git branch --l
+  > $git checkout --orphan gh-pages  (this creates the orphan branch gh-pages from the master branch. The branch should initially have all documents from the master).
+  > $git rm -rf .  (removes everything in this repository. i.e. we are making it so their histories diverge)
 > git status .
 (check if all the files are gone)
 > git echo “Documentation link goes here” > README.md
