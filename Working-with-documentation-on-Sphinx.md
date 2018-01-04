@@ -122,11 +122,9 @@ converted with pandoc.
 
 Generating a PDF is more complex and currently requires a two-step process. The generation will require recent versions of both LaTeX and Sphinx. From the /doc/ directory do:
 
-  > make latex
-
-  > cd build/latex
-
-  > make
+>make latex
+>cd build/latex
+>make
 
 Then search for the *.pdf document created.
 
