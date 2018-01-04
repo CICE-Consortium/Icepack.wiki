@@ -1,11 +1,13 @@
 ## Getting Started
 
+### What is sphinx?
+
 The CICE documentation is written using reStructuredText (RST) markup language. 
-ReStructuredText is a markup language, like HTML, markdown or latex. 
+ReStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
 
-Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+### Where are the documentation files kept?
 
-The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack)
+The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-Icepack.pdf. 
 
 Here are the steps for working with the NCAR/CICE documentation:
 
