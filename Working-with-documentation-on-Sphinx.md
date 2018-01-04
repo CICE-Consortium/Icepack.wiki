@@ -55,7 +55,7 @@ To use linked references within the HTML you will need to have the sphinxcontrib
 
 ### Sphinx workflow
 
-Much of this workflow follows the general CICE-Consortium [Git Workflow and Developer's guide] (https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o/edit#heading=h.ugpwrwa68ov1). 
+Much of this workflow follows the general CICE-Consortium [Git Workflow and Developer's guide](https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o/edit#heading=h.ugpwrwa68ov1). 
 
 [Figure 1](https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow) is also a useful visualization for how the process works.
 
