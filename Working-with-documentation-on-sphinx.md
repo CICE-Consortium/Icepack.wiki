@@ -1,13 +1,45 @@
 ## Getting Started
 
-### What is sphinx?
+### What are sphinx and reStructuredText (RST)?
 
-The CICE documentation is written using reStructuredText (RST) markup language. 
-ReStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+The CICE documentation is written using reStructuredText (RST) markup language. ReStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a python tool for publishing RST documents in other formats such as HTML and PDF.
+
+### What is expected of me to change Icepack documentation?
+
+We expect that if you need to add or modify documentation for Icepack that you will be able to modify the RST source files and generate HTML using Sphinx. We are able to assist you in this process if necessary, but you should be able to make your documentation changes yourself and test the HTML generated. We will review it on a Pull Request to verify it is working properly and consistent with the rest of the Icepack documentation format.
+
+We do not expect you to generate a PDF of your documentation changes and include this as part of a pull request. Updated PDF documentation will be generated for each new release. 
 
 ### Where are the documentation files kept?
 
-The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-Icepack.pdf. 
+The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. 
+
+The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). 
+
+A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-Icepack.pdf. 
+
+## RST
+
+### Modifying RST files
+
+Open the RST file using a text editor and make the changes necessary. Note that from the [Icepack HTML] (https://cice-consortium.github.io/Icepack) there is a link called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
+
+Here are some basic resources for using RST files:
+* [RST Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
+* [RST Syntax] (https://wiki.typo3.org/ReST_Syntax)
+* [RST tables] (http://www.sphinx-doc.org/en/stable/rest.html#tables) - Note that tables can be tricky in Sphinx and we prefer using [comma separated tables] (http://docutils.sourceforge.net/docs/ref/rst/directives.html#csv-table) when possible.
+
+## Sphinx
+
+### Software required for Sphinx HTML generation
+
+* Install sphinx on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
+
+* [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
+
+ 
+
+## Sphinx workflow
 
 Here are the steps for working with the NCAR/CICE documentation:
 
@@ -58,15 +90,3 @@ this resets the generated html to whatever it was on the remote
       git add ...
       git commit -m "Update html"
       git push
-
-***
-
-Here are some resources for learning markup with reStructuredText and using Sphinx.
-
-* [reStructuredText Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
-* [ReST Syntax] (https://wiki.typo3.org/ReST_Syntax)
-* [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
-* [reStructured syntax] (http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
-
-For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
-> sudo port install py27-sphinx
