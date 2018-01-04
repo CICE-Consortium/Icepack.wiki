@@ -166,18 +166,17 @@ Steps to create orphan branch:
 
 5. If you set up a new orphan branch you will need to set up Sphinx stuff for it in the master branch. 
 
-Now you have set up the orphan branch, but you need to build the Sphinx stuff for it:
-> git checkout master 
-(switch to master branch in order to set up doc/source directory it will use and other Sphinx stuff)
-> cd doc
-> mkdir source
-> sphinx-quickstart 
-(Your local machine will prompt you with interactive options to choose. I had Alice B.’s guidance to do this but could look at an old conf.py file to see what options were chosen. You only do this once for a repo but conf.py can be changed later on).
-make/copy .gitignore from CICE repo to the main Icepack repository. Want to ignore html code when pushing to master branch. Also want to ignore emacs backup files (*~).
-> git status
-(should show the files conf.py, .gitignore, others? to initialize the Sphinx stuff)
-> git add .
-> git commit -m “Initial setup for Sphinx documentation”
-> git push origin master
-(push pages to your local master. Then either push upstream if you are an owner or *preferably* do a pull request to merge with the original repository)
+> $cd doc
+
+> $mkdir source
+
+> $sphinx-quickstart (This will prompt an interactive options to choose from to create a conf.py file. Note that the conf.py file can be changed later on)
+
+> $cp .gitignore from CICE-Consortium CICE or Icepack master repository. Make sure it will ignore HTML and Emacs back up files (*~) during commits and pushes. 
+
+> $git add .  (should show conf.py, .gitignore)
+
+> $git commit -m “Initial setup for Sphinx documentation”
+
+Do a pull request to add these to the master repository.
 
