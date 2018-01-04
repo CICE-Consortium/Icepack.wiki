@@ -51,59 +51,59 @@ The CICE-Consortium uses the following software to get successful Sphinx HTML bu
 
 You will need to use the conf.py file associated with the CICE-Consortium. This is found under /doc/source/conf.py and can be checked out of the repository. 
 
-To use linked references within the HTML you will need to have the sphinxcontrib-bibtex package as well as the zreferences.rst and master_list.bib files under /doc/source/ in the master repository. To add references, edit the master_list.bib file using the Articles and Books as examples for your addition. Please make sure to add a URL with the DOI. The list of references in master_list.bib is currently ordered sequentially from oldest to newest and alphabetically within a given year. Please continue this format when adding references. 
+To use linked references within the HTML you will need to have the sphinxcontrib-bibtex package as well as the zreferences.rst and master_list.bib files under /doc/source/ in the master repository. The list of references in master_list.bib is currently ordered sequentially from oldest to newest and alphabetically within a given year. To add references for your documentation, edit the master_list.bib file using the Articles and Books as examples for your addition(s). Please follow the format for ordering the date/alphabetization ad well as including a URL with the document's DOI. 
 
 ### Sphinx workflow
 
-Here are the steps for working with the NCAR/CICE documentation:
+Much of this workflow follows the general CICE-Consortium [Git Workflow and Developer's guide] (https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o/edit#heading=h.ugpwrwa68ov1). 
 
-* make sure Sphinx is installed on your local machine (See above).
+[Figure 1](https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow) is also a useful visualization for how the process works.
 
-* clone the gh-pages branch to your local machine
+1. Create a personal fork of the code you are modifying. Then create a branch called "documentation" to test just your RST changes without modifying any other part of the code in the repository. Clone this fork to your local machine with Sphinx installation to do the HTML generation and testing.
 
-  > $git clone -b gh-pages https://github.com/NCAR/CICE.git
+2. Add CICE-Consortium as upstream source so you can keep your fork updated and make PR easier.
 
-* edit the *.rst pages of interest in the ~/CICE/doc/source directory
+> $git remote add upstream https://github.com/CICE-Consortium/CICE
 
-* generate the html pages using Sphinx by running make in the ~/CICE/doc directory
-Note: you may need to update your PATH environment variable to include the 
-path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
+> $git remote --v (check that your personal fork is the "origin" and that the CICE-Consortium branch is the "upstream")
 
-  > $make html
- 
-* For Windows (to perform the make):   
+3. Check your branch and pull upstream changes
 
-  > sphinx-build -b html sourcedir builddir 
+> $git status (check available branches from your personal fork)
 
-* view your changes in a local browser window using::
+> $git checkout documentation
 
-  > open ~/CICE/doc/build/html/index.html
+> $git pull upstream documentation  (pulls changes from the CICE-Consortium repository to your fork and branch)
 
-* push changes back to the github gh-pages branch.
+4. Update the RST files
 
-  > git push origin gh-pages
+> $cd /doc/source/
 
-The resulting URL with the html generated pages is:
+> $vi FILE.RST  (change RST file)
 
-[https://ncar.github.io/CICE/doc/build/html/index.html] (https://ncar.github.io/CICE/doc/build/html/index.html)
+5. Test HTML
 
-## Avoiding Conflicts
+> $ cd ../  (be in the /doc/ directory)
 
-* Feel free to generate the html locally as often as you want, but do not commit the regenerated html yet
+> $make clean (gets rid of old html)
 
-* When you're finished with your changes, from the doc subdirectory:
+> $make html  (builds HTML into /build/html/ directory. It will also give you errors if there is a problem with the build)
 
-      git checkout -- doc/build
+> $open /build/html/FILE.html  (opens the local HTML on your browser for testing)
 
-this resets the generated html to whatever it was on the remote
+6. Getting the documentation back to the CICE-Consortium
 
-* Do the following in rapid succession to avoid conflicts:
+When you're happy with the HTML you've generated, you need to commit the RST to your personal fork then do a Pull Request to the CICE-Consortium that we will verify has worked properly.
 
-      git pull
-      make html
-      git add ...
-      git commit -m "Update html"
-      git push
+> $ cd /doc/
+
+> $git add *.rst
+
+> $git commit -m "ADD USEFUL MESSAGE HERE"
+
+> $git push origin  (pushes your changes to your local fork)
+
+From the GitHub website of your local fork and branch, immediately do a Pull Request to the CICE-Consortium. We will take care of testing and adding changed HTML to the gh-pages orphan branch.
 
 ## Other Tips and Tricks
 
