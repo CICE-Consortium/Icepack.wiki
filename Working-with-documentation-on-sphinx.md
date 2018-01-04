@@ -2,21 +2,21 @@
 
 ### What are sphinx and reStructuredText (RST)?
 
-The CICE documentation is written using reStructuredText (RST) markup language. ReStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a python tool for publishing RST documents in other formats such as HTML and PDF.
+The CICE and Icepack documentation is written using reStructuredText (RST) markup language. ReStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a python tool for publishing RST documents in other formats such as HTML and PDF.
 
-### What is expected of me to change Icepack documentation?
+### What is expected of me to change the documentation?
 
-We expect that if you need to add or modify documentation for Icepack that you will be able to modify the RST source files and generate HTML using Sphinx. We are able to assist you in this process if necessary, but you should be able to make your documentation changes yourself and test the HTML generated. We will review it on a Pull Request to verify it is working properly and consistent with the rest of the Icepack documentation format.
+We expect that if you need to add or modify documentation that you will be able to modify the RST source files and generate HTML using Sphinx. We are able to assist you in this process if necessary, but you should be able to make your documentation changes yourself and test the HTML generated. We will review it on a Pull Request to verify it is working properly and consistent with the rest of the documentation format.
 
 We do not expect you to generate a PDF of your documentation changes and include this as part of a pull request. Updated PDF documentation will be generated for each new release. 
 
 ### Where are the documentation files kept?
 
-The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. 
+The rst source files for generating html are stored in the master branch of the repository under /doc/source/. 
 
-The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). Note that the gh-pages is an orphan branch of the Icepack repository and has *only* the Sphinx generated HTML documentation and nothing else. 
+The html generated from these rst files is stored in the gh-pages branch of the repository and accessible from the URL to the linked, searchable User's Guide  on the [Main Wiki Page](https://github.com/CICE-Consortium/Icepack/wiki). Note that the gh-pages is an orphan branch of the repository and has *only* the Sphinx generated HTML documentation and nothing else. 
 
-A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-Icepack.pdf. 
+A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-*.pdf. 
 
 ## RST
 
