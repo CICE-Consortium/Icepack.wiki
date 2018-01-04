@@ -22,7 +22,7 @@ A PDF of the latest release documentation is available in the master branch at /
 
 ### Modifying RST files
 
-Open the RST file using a text editor and make the changes necessary. Note that from the [Icepack HTML] (https://cice-consortium.github.io/Icepack) there is a link called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
+Open the RST file using a text editor and make the changes necessary. Note that from the documentation (see link above) there is a hyperlink called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
 
 Here are some basic resources for using RST files:
 * [RST Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
