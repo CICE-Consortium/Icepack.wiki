@@ -113,7 +113,7 @@ If you start from a LaTeX (*.tex) document you will need to convert this to the 
 
 Once Pandoc is installed, the basic command line syntax to convert a file is:
 
-> pandoc NAMEIN.tex -f latex -t rst -s -ou NAMEOUT.rst
+> $pandoc NAMEIN.tex -f latex -t rst -s -ou NAMEOUT.rst
 
 The NAMEOUT.rst file can be directly edited for Sphinx. Pandoc does a beautiful job of converting the text, equations, and many tables. However, equation numbering, section linking, references, figures, and some tables required more hands on care
 to be sure they render correctly. 
@@ -137,18 +137,12 @@ Then search for the *.pdf document created.
 
 ### Creating an orphan branch
 
-To create documentation for a repository on GitHub we want to create an orphan branch for that
-repository. An orphan branch is a branch that has no history in common with the master repo off
-of which it was forked. In this case, the purpose for this is that the HTML pages created by 
-Sphinx will exist in the orphan branch while the source RST code used to create the html exists
-in the master repository. This way changes to the source code go into the evolving repository, but
-changes to the html are isolated to the orphan branch and when you try to merge it avoids conflicts
-related to the html that aren’t always caught by GitHub and could cause the documentation to break.
+An orphan branch is a branch that has no history in common with the master repository off of which it was forked. For the CICE-Consoritum, the purpose for this is that the HTML pages created by Sphinx will exist in the orphan branch while the source RST code used to create the HTML exists in the master repository. This way changes to the RST go into the evolving repository, but changes to the HTML are isolated to the orphan branch. This method avoids conflicts related to the HTML that aren’t always caught by GitHub merges and could cause the documentation to break.
 
 To create an orphan branch, you will need owner status for a repository. Steps to create orphan branch:
-On GitHub website create personal fork of the repo you’re interested in
-On GitHub website from your fork, get link for the repository
-On local machine:
+1. On GitHub website create personal fork of the repo you’re interested in
+2. On GitHub website from your fork, get link for the repository
+3. On local machine:
 > git clone URL
 > git branch --l
 > git checkout --orphan gh-pages
