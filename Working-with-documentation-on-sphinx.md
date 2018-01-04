@@ -25,9 +25,9 @@ A PDF of the latest release documentation is available in the master branch at /
 Open the RST file using a text editor and make the changes necessary. Note that from the User's Guide documentation (see link above) there is a hyperlink called "Show Source" on the left hand column that will show you the RST source code for the HTML you are viewing. This is a good way to see the syntax for tables, equations, linking references, labeling tables or figures, and correctly identifying documentation sections or subsections.
 
 Here are some basic resources for using RST files:
-* [RST Primer1] (http://www.sphinx-doc.org/en/stable/rest.html) and [RST Primer2] (http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
-* [RST Syntax] (https://wiki.typo3.org/ReST_Syntax)
-* [RST tables] (http://www.sphinx-doc.org/en/stable/rest.html#tables) - Note that tables can be tricky in Sphinx and we prefer using [comma separated tables] (http://docutils.sourceforge.net/docs/ref/rst/directives.html#csv-table) when possible.
+* [RST Primer1](http://www.sphinx-doc.org/en/stable/rest.html) and [RST Primer2](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
+* [RST Syntax](https://wiki.typo3.org/ReST_Syntax)
+* [RST tables](http://www.sphinx-doc.org/en/stable/rest.html#tables) - Note that tables can be tricky in Sphinx and we prefer using [comma separated tables] (http://docutils.sourceforge.net/docs/ref/rst/directives.html#csv-table) when possible.
 
 ## Sphinx
 
