@@ -4,11 +4,11 @@
 
 The CICE and Icepack documentation is written using reStructuredText (RST) markup language. ReStructuredText is a markup language, like HTML, markdown or LaTeX. Sphinx is a python tool for publishing RST documents in other formats such as HTML and PDF.
 
-### What is expected of me to change the documentation?
+### What is expected of *me* when changing the documentation?
 
-We expect that if you need to add or modify documentation that you will be able to modify the RST source files and generate HTML using Sphinx. We are able to assist you in this process if necessary, but you should be able to make your documentation changes yourself and test the HTML generated. We will review it on a Pull Request to verify it is working properly and consistent with the rest of the documentation format.
+We expect that if you need to add or modify documentation that you will be able to modify the RST source files and generate HTML using Sphinx in order to test the HTML generated. We will review the RST and HTML during a Pull Request to verify it is working properly and consistent with the rest of the CICE-Consortium documentation format.
 
-We do not expect you to generate a PDF of your documentation changes and include this as part of a pull request. Updated PDF documentation will be generated for each new release. 
+We do not expect you to generate a PDF of your documentation changes and include this as part of a pull request. Updated PDF documentation will be generated for each new release. The online HTML documentation, however, will be updated regularly with regular code development workflow. 
 
 ### Where are the documentation files kept?
 
