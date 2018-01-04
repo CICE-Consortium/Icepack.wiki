@@ -51,11 +51,11 @@ To use linked references
 
 Here are the steps for working with the NCAR/CICE documentation:
 
-* make sure Sphinx is installed on your local machine. See [Installing Sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
+* make sure Sphinx is installed on your local machine (See above).
 
 * clone the gh-pages branch to your local machine
 
-  > git clone -b gh-pages https://github.com/NCAR/CICE.git
+  > $git clone -b gh-pages https://github.com/NCAR/CICE.git
 
 * edit the *.rst pages of interest in the ~/CICE/doc/source directory
 
@@ -63,7 +63,7 @@ Here are the steps for working with the NCAR/CICE documentation:
 Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
 
-  > make html
+  > $make html
  
 * For Windows (to perform the make):   
 
@@ -122,9 +122,11 @@ converted with pandoc.
 
 Generating a PDF is more complex and currently requires a two-step process. The generation will require recent versions of both LaTeX and Sphinx. From the /doc/ directory do:
 
->make latex
->cd build/latex
->make
+> $make latex
+
+> $cd build/latex
+
+> $make
 
 Then search for the *.pdf document created.
 
