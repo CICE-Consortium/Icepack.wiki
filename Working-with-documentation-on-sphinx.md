@@ -14,7 +14,7 @@ We do not expect you to generate a PDF of your documentation changes and include
 
 The rst source files for generating html are stored in the master branch of the Icepack repository under /doc/source/. 
 
-The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). 
+The html generated from these rst files is stored in the gh-pages branch of the Icepack repository and accessible from the URL [https://cice-consortium.github.io/Icepack](https://cice-consortium.github.io/Icepack). Note that the gh-pages branch of the Icepack repository has *only* the Sphinx generated HTML documentation and nothing else. 
 
 A PDF of the latest release documentation is available in the master branch at /doc/CICE-Consortium-Icepack.pdf. 
 
