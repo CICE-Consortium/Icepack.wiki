@@ -12,7 +12,7 @@ Prior release info is linked from https://github.com/CICE-Consortium/CICE/wiki
 
 ## User and Developer Guides
 Comprehensive information about the current version of Icepack is found in the [online and searchable documentation](https://cice-consortium.github.io/Icepack/), including a 
-["Quick Start" section](https://cice-consortium.github.io/Icepack/icepack_1_introduction.html#quick-start), a science guide and a user guide.
+["Quick Start" section](https://cice-consortium.github.io/Icepack/icepack_1_introduction.html#quick-start), a science guide and a user guide.  Note that the Table of Contents can be accessed at any point by clicking the upper left hand "Icepack 1.0 documentation" link.
 
 [CICE Git and Workflow Guide](https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o) (includes instructions for working with Icepack)
 
