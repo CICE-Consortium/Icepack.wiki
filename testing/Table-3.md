@@ -1,7 +1,7 @@
 
 | First Header  | Second Header | Third Header |
 | ------------- | ------------- | ------------- |
-| ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `cell 1 1`  | cell 1 2  |
+| ![#00C000](https://placehold.it/15/00C000/000000?text=+) `pass`  | ![#F00000](https://placehold.it/15/F00000/000000?text=+) `fail` | ![#CCCC00](https://placehold.it/15/FFCC00/000000?text=+) `check` |
 | cell 2 1 | cell 2 2  |  cell 2 3 |
 | cell 3 1 | cell 3 2 | cell 3 3 |
 | cell 4 1 | cell 4 2 | cell 4 3 |
