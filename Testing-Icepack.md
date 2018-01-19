@@ -1,4 +1,4 @@
-Instructions for setting up standard tests (e.g. regression, restart) are in [README.test](https://github.com/CICE-Consortium/Icepack/blob/master/README.test)
+Instructions for setting up standard tests (e.g. regression, restart) are in [README.test](https://github.com/CICE-Consortium/Icepack/blob/master/README.test). The [online documentation](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) provides more detailed information about testing Icepack.
 
 ## Forcing Data
 
