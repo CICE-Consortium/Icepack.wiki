@@ -23,4 +23,5 @@ $ cd /archive/Model-Data/CICE/
 The use standard ftp commands to obtain the relevant files from these subdirectories.
 
 ## Test results
-(links)
+
+Test results are posted on a separate [Test-Results github page](https://github.com/CICE-Consortium/Test-Results/wiki).
