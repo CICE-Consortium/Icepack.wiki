@@ -1,4 +1,4 @@
-The [online documentation](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) provides more detailed information about testing Icepack.
+The [searchable online documentation](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) provides more detailed information about testing Icepack including how to run standard tests (e.g. regression) and report test results.
 
 ## Forcing Data
 
