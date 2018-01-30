@@ -31,10 +31,7 @@ To port Icepack to your machine, you may do the following:
 Icepack is also downloaded automatically when CICE is cloned.  We recommend making changes to Icepack via a separate repository rather than using the version linked as a CICE submodule.
 
 ## Testing
-Specific instructions for setting up standard tests (e.g. regression, restart) are in the 
-[Testing](https://cice-consortium.github.io/Icepack/icepack_3_user_guide.html#testing-icepack) subsection of the documentation.
-
-The near-surface data for testing Icepack is available from [ftp](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz). 
+More detailed information is available on the [Testing-Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Testing-Icepack) page including information about setting up standard tests (e.g. regression, restart) and obtaining near-surface forcing data is found here.
 
 ## CICE Community Discussion
 A community [bulletin board](https://bb.cgd.ucar.edu/forums/cice-consortium-model-development) has been set up for the CICE-Consortium community to discuss model development including bugs, diagnostics, and future directions. There are subforums for discussion of particular topics (e.g. repository questions) as well as a general forum. These forums will be monitored by consortium members but are open to the general community. To start or respond to a discussion topic users will need to create an account by clicking the "Login" button at the top of the page and then following the directions under "Create new account."
