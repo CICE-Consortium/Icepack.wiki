@@ -18,6 +18,7 @@ Comprehensive information about the current version of Icepack is found in the [
 
 The [About-Us repository](https://github.com/CICE-Consortium/About-Us) and [wiki](https://github.com/CICE-Consortium/About-Us/wiki) contain additional information, including contact information and instructions for code developers.
 
+## Porting Icepack
 To port Icepack to your machine, you may do the following:
 1.  Install external software.
 + a Fortran compiler
