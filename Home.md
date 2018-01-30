@@ -25,8 +25,8 @@ To port Icepack to your machine, you may do the following:
 2.  Download Icepack.  We recommend using github to interact with the Consortium; other download options are listed in the [README.md](https://github.com/CICE-Consortium/Icepack/blob/master/README.md) file.
 + fork the Icepack repository
 + clone the code as described in the [CICE Git and Workflow Guide](https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o)
-3. Follow instructions as in the ["Quick Start" section](https://cice-consortium.github.io/Icepack/icepack_1_introduction.html#quick-start) of the documentation.
-4. Download and untar the [forcing data](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz) to the location defined in the scripts (ICEPACK_MACHINE_INPUTDATA in the env file), for basic testing.
+3. Follow instructions as in the ["Quick Start" section](https://cice-consortium.github.io/Icepack/intro/quickstart.html) of the documentation.
+4. Download and untar the [forcing data](https://github.com/CICE-Consortium/Icepack/wiki/Testing-Icepack) to the location defined in the scripts (ICEPACK_MACHINE_INPUTDATA in the env file), for basic testing.
 
 Icepack is also downloaded automatically when CICE is cloned.  We recommend making changes to Icepack via a separate repository rather than using the version linked as a CICE submodule.
 
