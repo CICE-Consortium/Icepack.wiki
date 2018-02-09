@@ -1,6 +1,6 @@
 # Important changes to the code since the last numbered release
 
-     Date of last update:  3 Feb 2018
+     Date of last update:  9 Feb 2018
      By:  E. Hunke
      Last numbered version:  CICE v5.1.2  
 
@@ -13,6 +13,7 @@ Additional enhancements:
 - A warning package captures diagnostic and error information from within the column physics, for printing by the driver
 
 Bug fixes:
+- Use vvel instead of uvel for y-component of atmosphere-ice stress with high-frequency option
 - Use net shortwave sum instead of cosine of the zenith angle to limit shortwave calculation for low-/no-light conditions
 - Correct roundoff errors in the delta-Eddington shortwave calculation
 - Define interface temperature in the brine height parameterization
