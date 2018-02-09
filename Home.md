@@ -1,7 +1,6 @@
 
 # **Welcome to the [Icepack](https://github.com/CICE-Consortium/Icepack) wiki!**
 
-*This page is under construction, as is the code, documentation, and testing infrastructure*
 
 This repository contains the Icepack sea ice column physics code, which has been split out from the [CICE](https://github.com/CICE-Consortium/CICE) sea ice numerical model.  CICE includes Icepack as a git submodule. 
 
@@ -14,7 +13,7 @@ Prior release info is linked from https://github.com/CICE-Consortium/CICE/wiki
 Comprehensive information about the current version of Icepack is found in the [online and searchable documentation](https://cice-consortium.github.io/Icepack/), including a 
 ["Quick Start" section](https://cice-consortium.github.io/Icepack/intro/quickstart.html), a [science guide](https://cice-consortium.github.io/Icepack/science_guide/index.html), a [user guide](https://cice-consortium.github.io/Icepack/user_guide/index.html), and a [developer guide](https://cice-consortium.github.io/Icepack/developer_guide/index.html).  Note that the Table of Contents can be accessed at any point by clicking the upper left hand "Icepack 1.0 documentation" link.
 
-[CICE Git and Workflow Guide](https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o) (includes instructions for working with Icepack)
+[CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) (includes instructions for working with Icepack)
 
 The [About-Us repository](https://github.com/CICE-Consortium/About-Us) and [wiki](https://github.com/CICE-Consortium/About-Us/wiki) contain additional information, including contact information and instructions for code developers.
 
@@ -25,7 +24,7 @@ To port Icepack to your machine, you may do the following:
 + gnuplot ??? (for visualization of test results)
 2.  Download Icepack.  We recommend using github to interact with the Consortium; other download options are listed in the [README.md](https://github.com/CICE-Consortium/Icepack/blob/master/README.md) file.
 + fork the Icepack repository
-+ clone the code as described in the [CICE Git and Workflow Guide](https://docs.google.com/document/d/1rR6WAvZQT9iAMUp-m_HZ06AUCCI19mguFialsMCYs9o)
++ clone the code as described in the [CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance)
 3. Follow instructions as in the ["Quick Start" section](https://cice-consortium.github.io/Icepack/intro/quickstart.html) of the documentation.
 4. Download and untar the [forcing data](https://github.com/CICE-Consortium/Icepack/wiki/Testing-Icepack) to the location defined in the scripts (ICEPACK_MACHINE_INPUTDATA in the env file), for basic testing.
 
