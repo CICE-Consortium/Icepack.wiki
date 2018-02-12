@@ -1,14 +1,12 @@
-The [searchable online documentation](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) provides more detailed information about testing Icepack including how to run standard tests (e.g. regression) and report test results.
+See the [**User Guide**](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) for more detailed information about testing Icepack including how to run standard tests (e.g. regression) and report test results.
 
 ## Forcing Data
 
-The near surface data required for testing Icepack at a single point can be found at the following anonymous FTP site. The NetCDF and ASCII files provided contain downwelling longwave and shortwave fluxes, latent and sensible heat fluxes, precipitation rate, and near surface potential temperature and specific humidity. The metadata for these fields is contained in the NetCDF files and as a header in the ASCII files.
+The near surface data required for testing Icepack at a single point can be found at the following anonymous FTP site. The ASCII files provided contain various atmospheric and/or oceanic forcing fields.  Some netCDF files (with metadata) are also available but netCDF is not yet implemented in the Icepack driver.  There are currently five types of data, including output from [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset for 2015, measurements from the Ice Station Polarstern (2004) and N-ICE (2015) field experiments, a monthly climatology based on [Lindsay 1998](https://doi.org/10.1175/1520-0442(1998)011<0313:TVOTEB>2.0.CO;2), and default values representative of winter, spring and summer.  Forcing fields that are unavailable in a chosen data file take default values for the season set in namelist.
 
-_Beaufort Sea data:_
+Further information about the data sets can be found in the [User Guide](https://cice-consortium.github.io/Icepack/user_guide/ug_running.html#forcing-data).
 
-These data are for a single point in the Beaufort Sea (70N, 220W). These contain 1 year of hourly forcing for the period of January 1, 2015 (00:00UTC) to December 31, 2015 (23:00UTC) from the [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset. 
 Data are available here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz
-
 
 To access these files from the command line instead of the URLs listed above:
 
