@@ -1,3 +1,1 @@
-## Quickstart Guide
-
-The quickstart guide to working with Sphinx is located on the [CICE-Consortium CICE wiki](https://github.com/CICE-Consortium/CICE/wiki/Working-with-Sphinx-documentation).  
+The [developer's guide section](https://cice-consortium.github.io/Icepack/developer_guide/dg_documentation.html) of the documentation provides information about working with the Icepack documentation tool Sphinx.  
