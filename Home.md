@@ -11,11 +11,17 @@ Release information from CICE versions prior to version 6 is contained in the [R
 
 Icepack releases are “functional releases” in the sense that the code runs, does not crash, passes various tests, and requires further work to establish its scientific validity. In general, users are *not* encouraged to use any of the CICE Consortium’s model configurations to obtain “scientific” results. The test configurations are useful for model development, but sea ice models must be evaluated from a physical standpoint in a couple system because simplified configurations do not necessarily represent what is actually happening in the fully coupled system that includes interactive ocean and atmosphere components.
 
-## User and Developer Guides
-Comprehensive information about the current version of Icepack is found in the [online and searchable documentation](https://cice-consortium.github.io/Icepack/), including a 
-["Quick Start" section](https://cice-consortium.github.io/Icepack/intro/quickstart.html), a [science guide](https://cice-consortium.github.io/Icepack/science_guide/index.html), a [user guide](https://cice-consortium.github.io/Icepack/user_guide/index.html), and a [developer guide](https://cice-consortium.github.io/Icepack/developer_guide/index.html).  Note that the Table of Contents can be accessed at any point by clicking the upper left hand "Icepack 1.0 documentation" link.
+## Documentation
 
-[Icepack Documentation](https://cice-consortium.github.io/Icepack/)   
+Detailed and searchable online documentation of Icepack can be found at https://cice-consortium.github.io/Icepack with the following sections:
+- [Quick Start](https://cice-consortium.github.io/Icepack/intro/quickstart.html), which has instructions for running the model. 
+- [Science guide](https://cice-consortium.github.io/Icepack/science_guide/index.html)
+- [User guide](https://cice-consortium.github.io/Icepack/user_guide/index.html) with a [Testing](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) subsection with instructions for setting up standard tests (e.g. regression, restart).
+- [Developer guide](https://cice-consortium.github.io/Icepack/developer_guide/index.html) with a [Documentation](https://cice-consoritum.github.io/Icepack/developer_guide/dg_documentation.html) subsection with instructions on how to update documentation using Sphinx along with code development.
+- [Index](https://cice-consortium.github.io/Icepack/icepack_index.html)
+
+**Note that the documentation Table of Contents can be accessed at any point by clicking the upper left hand "Icepack x.x.xx documentation" link.**
+ 
 [CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) (includes instructions for working with Icepack)
 
 The [About-Us repository](https://github.com/CICE-Consortium/About-Us) and [wiki](https://github.com/CICE-Consortium/About-Us/wiki) contain additional information, including contact information and instructions for code developers.
