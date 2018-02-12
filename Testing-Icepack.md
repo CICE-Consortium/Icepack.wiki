@@ -1,4 +1,4 @@
-See the [**User Guide**](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) for more detailed information about testing Icepack including how to run standard tests (e.g. regression) and report test results.
+See the User Guide [testing section](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) for more detailed information about testing Icepack including how to run standard tests (e.g. regression) and report test results.
 
 ## Forcing Data
 
