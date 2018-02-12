@@ -2,14 +2,14 @@
 # **Welcome to the [Icepack](https://github.com/CICE-Consortium/Icepack) wiki!**
 
 
-This repository contains the Icepack sea ice column physics code, which has been split out from the [CICE](https://github.com/CICE-Consortium/CICE) sea ice numerical model.  CICE includes Icepack as a git submodule. 
+This repository contains the Icepack sea ice column physics code, which was separated from the [CICE](https://github.com/CICE-Consortium/CICE) sea ice numerical model after CICE v5.1.2 was released.  CICE includes Icepack as a git submodule. 
 
 ## Release Notes  
 Code documentation is included within each code repository, and links to data and other information can be found on the wiki pages of each repository.  
  
-Prior release info is linked from https://github.com/CICE-Consortium/CICE/wiki
+Release information from CICE versions prior to version 6 is contained in the [Release Notes](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) links from the [CICE-svn-trunk repository](https://github.com/CICE-Consortium/CICE-svn-trunk).
 
-Please note that Icepack releases are “functional releases” in the sense that the code runs, does not crash, passes various tests, and requires further work to establish its scientific validity. In general, users are *not* encouraged to use any of the CICE Consortium’s model configurations to obtain “scientific” results. The test configurations are useful for model development, but sea ice models must be evaluated from a physical standpoint in a couple system because simplified configurations do not necessarily represent what is actually happening in the fully coupled system that includes interactive ocean and atmosphere components.
+Icepack releases are “functional releases” in the sense that the code runs, does not crash, passes various tests, and requires further work to establish its scientific validity. In general, users are *not* encouraged to use any of the CICE Consortium’s model configurations to obtain “scientific” results. The test configurations are useful for model development, but sea ice models must be evaluated from a physical standpoint in a couple system because simplified configurations do not necessarily represent what is actually happening in the fully coupled system that includes interactive ocean and atmosphere components.
 
 ## User and Developer Guides
 Comprehensive information about the current version of Icepack is found in the [online and searchable documentation](https://cice-consortium.github.io/Icepack/), including a 
