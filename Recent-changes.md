@@ -13,7 +13,7 @@ Additional enhancements:
 - A warning package captures diagnostic and error information from within the column physics, for printing by the driver
 
 Bug fixes:
-- limit exponential arguments to avoid underflows in shortwave, mechanical redistribution, brine height (PR #127 #158 #169)
+- limit exponential arguments to avoid underflows in shortwave, mechanical redistribution, brine height (PR #127 #132 #158 #169)
 - Use vvel instead of uvel for y-component of atmosphere-ice stress with high-frequency option (PR #142)
 - Use net shortwave sum instead of cosine of the zenith angle to limit shortwave calculation for low-/no-light conditions
 - Correct roundoff errors in the delta-Eddington shortwave calculation
