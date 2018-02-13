@@ -4,13 +4,19 @@
      By:  E. Hunke
      Last numbered version:  CICE v5.1.2  
 
-CICE was refactored to separate the column physics code from the rest of the model.  The column physics is now the core of Icepack, and a driver and testing scripts have been implemented.
+The CICE Consortium’s new sea ice column physics code includes all physical parameterizations from the CICE sea ice model that are limited to single grid-cell columns or Lagrangian elements, independent of the grid and other sea ice model infrastructure. Many aspects of the physics and biogeochemistry that were previously embedded in CICE version 5 now reside within Icepack, and new features have also been added.  In addition to the column physics modules from CICE, this software package includes a stand-alone driver and automated testing using a comprehensive test suite.  
 
-Additional enhancements:
+Enhancements:
 - Full vertical biogeochemistry code, including particulate iron, humic material, modal aerosols, proteins, stationary and mobile phases
-- Biogeochemistry can now feed back on sea ice physics through the shortwave formulation
-- The ice velocity can optionally be included in the calculation of wind stress
-- A warning package captures diagnostic and error information from within the column physics, for printing by the driver
+- Biogeochemical feedback on sea ice physics through the shortwave formulation
+- Optional inclusion of ice velocity in the calculation of wind stress
+- Multiple options for column forcing, including [CFS](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) model output, Arctic and Antarctic physical and biogeochemical measurements, and an Arctic climatology
+- A warning package that captures diagnostic and error information from within the column physics, for printing by the driver
+- A comprehensive test suite of various configuration options for full code coverage
+- Automated testing using Travis CI
+- Automated test reporting organized by hash, version, machine and branch, for both the primary Consortium repository and user forks
+- Online documentation
+- A flexible, extensible, robust interface between the column physics modules and the driver
 
 Bug fixes:
 - limit exponential arguments to avoid underflows in shortwave, mechanical redistribution, brine height (PR #127 #132 #158 #169)
