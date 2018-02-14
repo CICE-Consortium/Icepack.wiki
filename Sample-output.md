@@ -1,4 +1,4 @@
-## Examples of Icepack model output
+## Icepack version 1.0.0
 The x-axis is time (0-5 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
 
 [[images/Icepackv1_0_0-fullITD.png]]
