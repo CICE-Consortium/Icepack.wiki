@@ -43,7 +43,7 @@ To port Icepack to your machine, you may do the following:
 Icepack is also downloaded automatically when CICE is cloned.  We recommend making changes to Icepack via a separate repository rather than using the version linked as a CICE submodule, unless changes to CICE must also be made concurrently.  See the [CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance).
 
 ## Testing
-See  [Testing Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Testing-Icepack)  for links to testing information  and near-surface forcing data.  Results from our standard suite of tests can be found in the [Test Results](https://github.com/CICE-Consortium/Test-Results/wiki) repository.
+See  [Testing Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Testing-Icepack)  for links to testing information  and near-surface forcing data.  Results from our standard suite of tests can be found in the [Test Results wiki](https://github.com/CICE-Consortium/Test-Results/wiki).
 
 ## CICE Community Discussion
 A community [bulletin board](https://bb.cgd.ucar.edu/forums/cice-consortium-model-development) has been set up for the CICE Consortium community to discuss model development including bugs, diagnostics, and future directions. There are subforums for discussion of particular topics (e.g. repository questions) as well as a general forum. These forums will be monitored by Consortium members but are open to the general community. To start or respond to a discussion topic users will need to create an account by clicking the "Login" button at the top of the page and then following the directions under "Create new account."
