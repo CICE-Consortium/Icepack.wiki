@@ -1,4 +1,4 @@
-Detailed and searchable online documentation of Icepack is hosted through readthedocs and can be found athttps://readthedocs.org/projects/cice-consortium-icepack/ 
+Detailed and searchable online documentation of Icepack is hosted through https://readthedocs.org/ and can be found at: https://readthedocs.org/projects/cice-consortium-icepack/ 
 
 The most up to date HTML is available through the ["master" version](http://cice-consortium-icepack.readthedocs.io/en/master/). This links to the GitHub master branch and is a living document that will change regularly with changes to the code.
 
