@@ -15,5 +15,5 @@ Relevant links from the most up to date (aka "master") version of the documentat
 **Note that the documentation Table of Contents can be accessed at any point by clicking the upper left hand "Icepack x.x.xx documentation" link.**
 
 ## Working with Documentation
-Whenever you modify the model you should update documentation. The [Documentation](http://cice-consortium-icepack.readthedocs.io/en/master/developer_guide/dg_documentation.html) subsection of the User's Guide provides  instructions on how to update documentation along with code development using readthedocs.
+Whenever you modify the model you should update documentation. The [Documentation System](http://cice-consortium-icepack.readthedocs.io/en/master/developer_guide/dg_documentation.html) subsection of the User's Guide provides  instructions on how to update documentation along with code development using readthedocs.
 
