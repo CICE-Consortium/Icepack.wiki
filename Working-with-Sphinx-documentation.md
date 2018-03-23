@@ -1,1 +1,0 @@
-The [developer's guide section](https://cice-consortium.github.io/Icepack/developer_guide/dg_documentation.html) of the documentation provides information about working with the Icepack documentation tool Sphinx.  
