@@ -13,7 +13,7 @@ Icepack releases are “functional releases” in the sense that the code runs, 
 
 ## Documentation
 
-The [Icepack Documentation](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Documentation) wiki page has more information on where to find information about Icepack and how to modify the documentation during code development. 
+The [Icepack Documentation](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Documentation) wiki page details the information about Icepack and how to modify the documentation during code development. 
  
 [CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) (includes instructions for working with Icepack)
 
