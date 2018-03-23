@@ -2,7 +2,7 @@ Detailed and searchable online documentation of Icepack is hosted through readth
 
 The most up to date HTML is available through the ["master" version](http://cice-consortium-icepack.readthedocs.io/en/master/). This links to the GitHub master branch and is a living document that will change regularly with changes to the code.
 
-Archived versions of released code are also available in HTML and PDF under [Downloads](https://readthedocs.org/projects/cice-consortium-icepack/downloads/).
+Archived versions of documentation with each version of released code are also available in HTML and PDF formats under [Downloads](https://readthedocs.org/projects/cice-consortium-icepack/downloads/).
 
 ## Documentation Sections
 Relevant links from the most up to date (aka "master") version of the documentation:
