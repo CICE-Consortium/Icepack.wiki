@@ -1,4 +1,11 @@
-Detailed and searchable online documentation of Icepack can be found at https://cice-consortium.github.io/Icepack with the following sections:
+Detailed and searchable online documentation of Icepack is hosted through readthedocs and can be found athttps://readthedocs.org/projects/cice-consortium-icepack/ 
+
+The most up to date HTML is available through the ["master" version]9http://cice-consortium-icepack.readthedocs.io/en/master/). This links to the GitHub master branch and is a living document that will change regularly with changes to the code.
+
+Archived versions of released code are also available in HTML and PDF under [Downloads](https://readthedocs.org/projects/cice-consortium-icepack/downloads/).
+
+
+with the following sections:
 - [Quick Start](https://cice-consortium.github.io/Icepack/intro/quickstart.html), which has instructions for running the model. 
 - [Science guide](https://cice-consortium.github.io/Icepack/science_guide/index.html)
 - [User guide](https://cice-consortium.github.io/Icepack/user_guide/index.html) with a [Testing](https://cice-consortium.github.io/Icepack/user_guide/ug_testing.html) subsection with instructions for setting up standard tests (e.g. regression, restart).
