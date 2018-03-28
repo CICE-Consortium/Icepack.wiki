@@ -13,15 +13,16 @@ Icepack releases are “functional releases” in the sense that the code runs, 
 
 ## Documentation
 
-The [Icepack Documentation](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Documentation) wiki page details the information available about Icepack and how to modify the documentation during code development. 
- 
+[readthedocs Icepack Documentation](https://readthedocs.org/projects/cice-consortium-icepack/) 
+
+The [Icepack Documentation wiki page](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Documentation) details the information available about Icepack and how to modify the documentation during code development. 
+
 [CICE Git Workflow Guidance](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) (includes instructions for working with Icepack)
 
 The [About-Us repository](https://github.com/CICE-Consortium/About-Us) and [wiki](https://github.com/CICE-Consortium/About-Us/wiki) contain additional information, including contact information and instructions for code developers.
 
 The [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ) includes questions regarding both CICE and Icepack.
-
-
+   
 ## Porting
 To port Icepack to your machine, you may do the following:
 1.  Install external software.
