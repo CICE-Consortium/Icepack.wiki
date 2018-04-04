@@ -1,12 +1,13 @@
 # Important changes to the code since the last numbered release
 
-     Date of last update:  17 Mar 2018
+     Date of last update:  3 Apr 2018
      By:  E. Hunke
      Last numbered version:  Icepack v1.0.0  
 
 Enhancements:
 - Additional machine support [#181](https://github.com/CICE-Consortium/Icepack/pull/181)
 - Change statement functions to Fortran standard functions [#181](https://github.com/CICE-Consortium/Icepack/pull/181)
+- Moved documentation to readthedocs [#187](https://github.com/CICE-Consortium/Icepack/pull/187)
 
 Bug fixes:
 - Ensure that the runlogs are correctly found if a build fails on Travis [#173](https://github.com/CICE-Consortium/Icepack/pull/173)
