@@ -1,4 +1,4 @@
-** NEEDS CORRECT DOIs for 1.0.1 and 1.0 AND DOC LINKS for 1.0.2 and 1.0PDF, WHICH DON'T CURRENTLY EXIST...
+**_NEEDS CORRECT DOIs for 1.0.1 and 1.0 AND DOC LINKS for 1.0.2 and 1.0PDF, WHICH DON'T CURRENTLY EXIST..._**
 
 version | release page | repository | documentation | DOI |
 ----|:---:|:---:|:---:|---|
