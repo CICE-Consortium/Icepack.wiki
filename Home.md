@@ -1,5 +1,3 @@
-*This page is under construction, as is the code, documentation, and testing infrastructure*
-
 # **Welcome to the [Icepack](https://github.com/CICE-Consortium/Icepack) wiki!**
 This repository contains the Icepack sea ice column physics code, which was separated from the [CICE](https://github.com/CICE-Consortium/CICE) sea ice numerical model after CICE v5.1.2 was released.  CICE includes Icepack as a git submodule. Icepack is also downloaded automatically when CICE is cloned.  However, we recommend making changes to Icepack via a separate repository rather than using the version linked as a CICE submodule, unless changes to CICE must also be made concurrently.
 
