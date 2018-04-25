@@ -1,4 +1,4 @@
-**_NEED DOI for 1.0.1? AND DOC LINKS for 1.0.2 and 1.0PDF, WHICH DON'T CURRENTLY EXIST..._**
+**_NEED DOI for 1.0.1? AND DOC LINKS for 1.0.2_**
 
 version | release page | repository | documentation | DOI |
 ----|:---:|:---:|:---:|---|
