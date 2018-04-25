@@ -1,4 +1,4 @@
-**_NEED DOI for 1.0.1? AND DOC LINKS for 1.0.2_**
+**_NEED DOC LINKS for 1.0.2_**
 
 version | release page | repository | documentation | DOI |
 ----|:---:|:---:|:---:|---|
