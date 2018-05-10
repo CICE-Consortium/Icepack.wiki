@@ -1,5 +1,3 @@
-**_NEED DOC LINKS for 1.0.2_**
-
 version | release page | repository | documentation | DOI |
 ----|:---:|:---:|:---:|---|
 | **master** |  | [repo](https://github.com/CICE-Consortium/Icepack) | [html](http://cice-consortium-icepack.readthedocs.io/en/master/),[pdf](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf)  |  |
