@@ -9,7 +9,7 @@ Icepack is licensed for use through the CICE Consortium.
 [Icepack Version Index](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)   
 Numbered Icepack releases, including documentation.  Each release is available as branches in this repository or as tarballs.
 
-[Icepack Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/Icepack-Recent-Changes)    
+[Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-changes)    
 Information about developments on the master branch since the last numbered release.
 
 Icepack releases are “functional releases” in the sense that the code runs, does not crash, passes various tests, and requires further work to establish its scientific validity. In general, users are *not* encouraged to use any of the CICE Consortium’s model configurations to obtain “scientific” results. The test configurations are useful for model development, but sea ice models must be evaluated from a physical standpoint in a coupled system because simplified configurations do not necessarily represent what is actually happening in the fully coupled system that includes interactive ocean and atmosphere components.
