@@ -21,7 +21,7 @@ Then use standard ftp commands to obtain the relevant files from these subdirect
 
 ## Directory structure
 
-An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz file. You will need to extract the data from the downloaded *tar.gz files.
+An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz file. You will need to extract the data from the downloaded *tar.gz file.
 
 ```
 inputdata = '/glade/p/cesm/pcwg_dev/'  
@@ -43,3 +43,10 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
         SHEBA
            open_clos_lindsay.dat
 ```
+
+## Updated Files
+A list of file updates or additions will be shown here. We have adopted a convention of appending any new files with `_yyyymmdd` for the date the file was created to better track any file updates or additions. Updated files will be included in the Icepack_data.tar.gz data described above and users will be responsible for downloading and extracting the new files.
+
+### List of new files and date added to ftp tarball
+* 
+
