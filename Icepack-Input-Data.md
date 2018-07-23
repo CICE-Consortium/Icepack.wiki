@@ -18,3 +18,28 @@ To access these files from the command line instead of the URLs listed above::
 *    $ cd /archive/Model-Data/CICE/
 
 Then use standard ftp commands to obtain the relevant files from these subdirectories.
+
+## Directory structure
+
+An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz file. You will need to extract the data from the downloaded *tar.gz files.
+
+```
+inputdata = '/glade/p/cesm/pcwg_dev/'  
+   ICEPACK_data/
+       forcing/
+         CFS/
+           cfsv2_2015_220_70_01hr.nc
+           cfsv2_2015_220_70_01hr.txt
+         ISPOL_2004/            
+           ISPOL_atm_forcing_05092018.txt
+           ISPOL_atm_forcing.txt
+           nutrients_daily_ISPOL_WOA_field3.txt
+           pop_frc.gx1v3.051202_but_hblt_from_010815_ispol.txt
+         NICE_2015/            
+           NICE_atm_forcing_05092018.txt
+           NICE_atm_forcing.txt
+           nutrients_daily_ISPOL_WOA_field3.txt
+           oceanmixed_daily_3.txt
+        SHEBA
+           open_clos_lindsay.dat
+```
