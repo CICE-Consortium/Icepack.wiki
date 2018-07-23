@@ -1,6 +1,6 @@
 ## Forcing Data
 
-The near surface data required for testing Icepack at a single point can be found at the following anonymous FTP site. The ASCII files provided contain various atmospheric and/or oceanic forcing fields.  Some netCDF files (with metadata) are also available but netCDF is not yet implemented in the Icepack driver. Information on newly updated or added forcing files is described [below](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#updated-files).
+The near surface data required for testing Icepack at a single point can be found at the following anonymous FTP site. The ASCII files provided contain various atmospheric and/or oceanic forcing fields.  Some netCDF files (with metadata) are also available but netCDF is not yet implemented in the Icepack driver. Information on newly added or updated forcing files is described [below](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#updated-files).
 
 Specific instructions for setting up standard tests (e.g. regression, restart) are in the User's Guide section of the documentation. 
 
