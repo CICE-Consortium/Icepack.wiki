@@ -20,7 +20,7 @@ To access these files from the command line instead of the URLs listed above::
 Then use standard ftp commands to obtain the relevant files from these subdirectories.
 
 ## Updated Files
-Recently added or updated input data will be available in the complete input data download (ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data_all.tar.gz). However, users needing just the new files can download just the updated files here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data_new.tar.gz . 
+Recently added or updated input data will be available in the complete input data download (ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz). However, users needing just the new files can download just the updated files here: ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data_new.tar.gz . 
 
 A list of file updates or additions is shown below and will be updated with new additions. After 6 months the files will be incorporated in the full data files an no longer considered "new". Users will be responsible for downloading and extracting the new files.
 
