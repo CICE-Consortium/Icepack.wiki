@@ -1,7 +1,7 @@
 ## Contents
 * [Icepack version 1.0.0](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-output#icepack-version-100)
 * [CICE using Icepack v1.0.0 vs. CICE v.5.1.2](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-output#cice-results-using-icepack-v100-compared-with-cice-v512)
-** [How to add images to wiki]()
+* [How to add images to the wiki](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-output#how-to-add-images-to-the-wiki)
 
 ## Icepack version 1.0.0
 The x-axis is time (0-5 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
