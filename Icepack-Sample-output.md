@@ -1,3 +1,7 @@
+## Contents
+* [Contact the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#consortium-contact)
+* [Contribute to the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#contributing-to-the-consortium)
+
 ## Icepack version 1.0.0
 The x-axis is time (0-5 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
 
