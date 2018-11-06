@@ -15,6 +15,6 @@ Mean ice thickness from v5.1.2, CICE v6-alpha using Icepack v1.0.0, and their di
 
 [[images/CICEwIcepackv1_0_0-hi.png]]
 
-### How to add images to the wiki
+## How to add images to the wiki
 
 Clone the wiki, create a directory for the images if it does not already exist, copy the images into the directory, add paths to images in Wiki pages (see above). Then git add, commit, and push; there are no pull requests for this process as there are with the code portion of the repository.  Edit the wiki page online to add the image link, or do this in the clone before pushing.
