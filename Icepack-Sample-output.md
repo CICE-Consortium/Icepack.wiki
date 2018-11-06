@@ -1,6 +1,7 @@
 ## Contents
 * [Icepack version 1.0.0](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-output#icepack-version-100)
-* [CICE using Icepack v1.0.0 vs. CICE v.5.1.2](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#contributing-to-the-consortium)
+* [CICE using Icepack v1.0.0 vs. CICE v.5.1.2](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-output#cice-results-using-icepack-v100-compared-with-cice-v512)
+** [How to add images to wiki]()
 
 ## Icepack version 1.0.0
 The x-axis is time (0-5 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
@@ -16,4 +17,4 @@ Mean ice thickness from v5.1.2, CICE v6-alpha using Icepack v1.0.0, and their di
 
 ### How to add images to the wiki
 
-Clone the wiki, create a directory for the images if it does not already exist, copy the images into the directory, and git add, commit, push.  Edit the wiki page online to add the image link, or do this in the clone before pushing.
+Clone the wiki, create a directory for the images if it does not already exist, copy the images into the directory, add paths to images in Wiki pages (see above). Then git add, commit, and push; there are no pull requests for this process as there are with the code portion of the repository.  Edit the wiki page online to add the image link, or do this in the clone before pushing.
