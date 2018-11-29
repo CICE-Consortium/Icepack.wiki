@@ -1,6 +1,6 @@
 # Important changes to the code on the master branch since the last numbered release
 
-     Date of last update:  16 Nov 2018
+     Date of last update:  28 Nov 2018
      By:  E. Hunke
      Last numbered version:  Icepack v1.0.2  
 
@@ -9,14 +9,14 @@ Enhancements:
 - Change statement functions to Fortran standard functions [#181](https://github.com/CICE-Consortium/Icepack/pull/181)
 - Improved code coverage with extended tests [#196](https://github.com/CICE-Consortium/Icepack/pull/196)
 - Make automated testing easier [#207](https://github.com/CICE-Consortium/Icepack/pull/207)
-- Support coupling in RASM [#208](https://github.com/CICE-Consortium/Icepack/pull/208)
+- Support coupling in RASM [#208](https://github.com/CICE-Consortium/Icepack/pull/208) [#232](https://github.com/CICE-Consortium/Icepack/pull/232)
 - Reordered ice_in [#210](https://github.com/CICE-Consortium/Icepack/pull/210)
-- Improved warning system [#212](https://github.com/CICE-Consortium/Icepack/pull/212)
+- Improved warning system [#212](https://github.com/CICE-Consortium/Icepack/pull/212) [#234](https://github.com/CICE-Consortium/Icepack/pull/234)
 - Move emissivity into namelist [#213](https://github.com/CICE-Consortium/Icepack/pull/213)
 - Improve initialization for use in CICE [#216](https://github.com/CICE-Consortium/Icepack/pull/216)
 - Add CMIP6 support [#219](https://github.com/CICE-Consortium/Icepack/pull/219) was reverted in [#224](https://github.com/CICE-Consortium/Icepack/pull/224) and replaced with [#225](https://github.com/CICE-Consortium/Icepack/pull/225)
 - Add namelist option to dump restart information at the end of the run [#221](https://github.com/CICE-Consortium/Icepack/pull/221)
-- Update documentation
+- Update documentation and license
 
 Bug fixes:
 - Ensure that the runlogs are correctly found if a build fails on Travis [#173](https://github.com/CICE-Consortium/Icepack/pull/173)
