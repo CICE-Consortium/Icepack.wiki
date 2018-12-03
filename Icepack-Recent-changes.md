@@ -5,7 +5,7 @@
      Last numbered version:  Icepack v1.0.2  
 
 Enhancements:
-- Additional machine support [#181](https://github.com/CICE-Consortium/Icepack/pull/181) [#206](https://github.com/CICE-Consortium/Icepack/pull/206) [#210](https://github.com/CICE-Consortium/Icepack/pull/210)[#240](https://github.com/CICE-Consortium/Icepack/pull/240)
+- Additional machine support [#181](https://github.com/CICE-Consortium/Icepack/pull/181) [#206](https://github.com/CICE-Consortium/Icepack/pull/206) [#210](https://github.com/CICE-Consortium/Icepack/pull/210) [#240](https://github.com/CICE-Consortium/Icepack/pull/240)
 - Change statement functions to Fortran standard functions [#181](https://github.com/CICE-Consortium/Icepack/pull/181)
 - Improved code coverage with extended tests [#196](https://github.com/CICE-Consortium/Icepack/pull/196)
 - Make automated testing easier [#207](https://github.com/CICE-Consortium/Icepack/pull/207)
