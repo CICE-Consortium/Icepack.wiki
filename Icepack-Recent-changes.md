@@ -1,11 +1,11 @@
 # Important changes to the code on the master branch since the last numbered release
 
-     Date of last update:  28 Nov 2018
+     Date of last update:  3 Dec 2018
      By:  E. Hunke
      Last numbered version:  Icepack v1.0.2  
 
 Enhancements:
-- Additional machine support [#181](https://github.com/CICE-Consortium/Icepack/pull/181) [#206](https://github.com/CICE-Consortium/Icepack/pull/206) [#210](https://github.com/CICE-Consortium/Icepack/pull/210)
+- Additional machine support [#181](https://github.com/CICE-Consortium/Icepack/pull/181) [#206](https://github.com/CICE-Consortium/Icepack/pull/206) [#210](https://github.com/CICE-Consortium/Icepack/pull/210)[#240](https://github.com/CICE-Consortium/Icepack/pull/240)
 - Change statement functions to Fortran standard functions [#181](https://github.com/CICE-Consortium/Icepack/pull/181)
 - Improved code coverage with extended tests [#196](https://github.com/CICE-Consortium/Icepack/pull/196)
 - Make automated testing easier [#207](https://github.com/CICE-Consortium/Icepack/pull/207)
