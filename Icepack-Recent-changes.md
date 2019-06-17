@@ -13,7 +13,7 @@ By:  T. Craig
 **Major changes:**
 
 **Enhancements:**
-* update the Pull Request Template [#260]((https://github.com/CICE-Consortium/Icepack/pull/260)
+* update the Pull Request Template [#260](https://github.com/CICE-Consortium/Icepack/pull/260)
 * machine updates [#250](https://github.com/CICE-Consortium/Icepack/pull/250), [#254](https://github.com/CICE-Consortium/Icepack/pull/254), [#258](https://github.com/CICE-Consortium/Icepack/pull/258), [#259](https://github.com/CICE-Consortium/Icepack/pull/259)
 * make bulletin board more visible in online info [#251](https://github.com/CICE-Consortium/Icepack/pull/251)
 * add ability for user to set the test directory [#253](https://github.com/CICE-Consortium/Icepack/pull/253)
