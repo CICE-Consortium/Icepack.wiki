@@ -13,6 +13,8 @@ By:  T. Craig
 **Major changes:**
 
 **Enhancements:**
+* update the internal version number to 1.1.1 [#262](https://github.com/CICE-Consortium/Icepack/pull/262)
+* update the Copyright as needed [#263](https://github.com/CICE-Consortium/Icepack/pull/263)
 * update the Pull Request Template [#260](https://github.com/CICE-Consortium/Icepack/pull/260)
 * machine updates [#250](https://github.com/CICE-Consortium/Icepack/pull/250), [#254](https://github.com/CICE-Consortium/Icepack/pull/254), [#258](https://github.com/CICE-Consortium/Icepack/pull/258), [#259](https://github.com/CICE-Consortium/Icepack/pull/259), [#261](https://github.com/CICE-Consortium/Icepack/pull/261)
 * make bulletin board more visible in online info [#251](https://github.com/CICE-Consortium/Icepack/pull/251)
