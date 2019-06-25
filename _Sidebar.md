@@ -1,5 +1,5 @@
 ### [**Icepack Home**](https://github.com/CICE-Consortium/Icepack/wiki)
-### [**Icepack releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)
+### [**Icepack Releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)
 ### [**Icepack Recent Changes**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-Changes)
 ### [**Icepack Input Data**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 ### [**Icepack Sample Output**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Sample-Output)
