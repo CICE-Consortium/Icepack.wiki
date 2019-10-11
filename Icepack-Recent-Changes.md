@@ -13,6 +13,14 @@ By:  T. Craig
 **Major changes:**
 
 **Enhancements:**
-* update travis to xenial build environment [#265](https://github.com/CICE-Consortium/Icepack/pull/265)
+
+* update model version to 1.1.2 [#277](https://github.com/CICE-Consortium/Icepack/pull/277)
+* added zenodo template [#267](https://github.com/CICE-Consortium/Icepack/pull/267)
+* machines
+  * update travis to xenial build environment [#265](https://github.com/CICE-Consortium/Icepack/pull/265)
+  * update cori port [#266](https://github.com/CICE-Consortium/Icepack/pull/266)
+  * update cheyenne compiler versions [#268](https://github.com/CICE-Consortium/Icepack/pull/268)
+  * add izumi port [#270](https://github.com/CICE-Consortium/Icepack/pull/270) [#273](https://github.com/CICE-Consortium/Icepack/pull/273)
+* update documentation
 
 **Bug fixes:**
