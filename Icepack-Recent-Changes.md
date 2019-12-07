@@ -12,7 +12,7 @@ By:  E. Hunke
 
 **Major changes:**
 
-* Add the joint thickness and floe size distribution (FSD) of L. Roach and colleagues [#281](https://github.com/CICE-Consortium/Icepack/pull/281) [#286](https://github.com/CICE-Consortium/Icepack/pull/286)
+* Add the joint thickness and floe size distribution (FSD) of L. Roach and colleagues [#281](https://github.com/CICE-Consortium/Icepack/pull/281) [#286](https://github.com/CICE-Consortium/Icepack/pull/286) [#288](https://github.com/CICE-Consortium/Icepack/pull/288)
 
 **Enhancements:**
 
