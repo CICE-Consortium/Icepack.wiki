@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  16 October 2019
+Date of last update:  6 December 2019
 
-By:  T. Craig
+By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.1.2  (Oct 16, 2019)
 
@@ -12,6 +12,16 @@ By:  T. Craig
 
 **Major changes:**
 
+Add the comprehensive floe size distribution of L. Roach and colleagues [#281](https://github.com/CICE-Consortium/Icepack/pull/281) [#286](https://github.com/CICE-Consortium/Icepack/pull/286)
+
 **Enhancements:**
 
+Update Icepack interface calls to use keywords [#282](https://github.com/CICE-Consortium/Icepack/pull/282)
+
+Enhance interface documentation [#284](https://github.com/CICE-Consortium/Icepack/pull/284)
+
+Improve automation of test reporting and Zenodo links [#278](https://github.com/CICE-Consortium/Icepack/pull/278)
+
 **Bug fixes:**
+
+None
