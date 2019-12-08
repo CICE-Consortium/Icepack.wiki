@@ -39,6 +39,7 @@ By:  E. Hunke
      * Move eight "n" arguments from icepack tracer _indices interfaces to icepack tracer _sizes interfaces
   * Fix error in NBGCLYR value in icepack bgcsklNice test (not bit-for-bit)
 * Enhance documentation [#284](https://github.com/CICE-Consortium/Icepack/pull/284) [#285](https://github.com/CICE-Consortium/Icepack/pull/285)
+* Update Version number [#287](https://github.com/CICE-Consortium/Icepack/pull/287)
 * Improve automation of test reporting and Zenodo links [#278](https://github.com/CICE-Consortium/Icepack/pull/278)
 
 **Bug fixes:**
