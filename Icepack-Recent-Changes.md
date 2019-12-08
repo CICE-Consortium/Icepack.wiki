@@ -4,7 +4,7 @@
 
 Date of last update:  7 December 2019
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.1.2  (Oct 16, 2019)
 
