@@ -17,7 +17,7 @@ By:  E. Hunke
 **Enhancements:**
 
 * Update Icepack interface calls to use keywords in the Icepack driver [#282](https://github.com/CICE-Consortium/Icepack/pull/282)
-* Technical updates and interface refactoring [#285](https://github.com/CICE-Consortium/Icepack/pull/285)
+* Technical updates and interface refactoring [#285](https://github.com/CICE-Consortium/Icepack/pull/285), [#289](https://github.com/CICE-Consortium/Icepack/pull/289)
   * Rename interface routines in icepack_mushy_physics and add them to icepack_intfc
      * temperature_mush -> icepack_mushy_temperature_mush 
      * liquid_fraction -> icepack_mushy_liquid_fraction
@@ -33,7 +33,10 @@ By:  E. Hunke
      * Split large tracer array and instead pass specific individual tracer arrays 
      * Rename argument zbion to trcrn_bgcsw
   * Modify several routines in icepack_shortwave.F90 to use internal values of tracer flags and indices
-  * Add ability to set ncat, nilyr, nslyr, nblyr, and nfsd via icepack tracer indices init and query methods
+  * Refactor several routines in icepack_tracers.F90 (not backwards compatible)
+     * Merge _sizes and _numbers interfaces and rename as _sizes
+     * Add ncat, nilyr, nslyr, nblyr, and nfsd in icepack tracer _sizes methods
+     * Move eight "n" arguments from icepack tracer _indices interfaces to icepack tracer _sizes interfaces
   * Fix error in NBGCLYR value in icepack bgcsklNice test (not bit-for-bit)
 * Enhance documentation [#284](https://github.com/CICE-Consortium/Icepack/pull/284) [#285](https://github.com/CICE-Consortium/Icepack/pull/285)
 * Improve automation of test reporting and Zenodo links [#278](https://github.com/CICE-Consortium/Icepack/pull/278)
