@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  5 February 2020
+Date of last update:  7 February 2020
 
 By:  E. Hunke
 
@@ -18,6 +18,7 @@ By:  E. Hunke
 * Update community bulletin board/forum links [#291](https://github.com/CICE-Consortium/Icepack/pull/291)
 * Add information for contributing [#293](https://github.com/CICE-Consortium/Icepack/pull/293)
 * Update documentation [#292](https://github.com/CICE-Consortium/Icepack/pull/292)
+* Update machines/compilers [#295](https://github.com/CICE-Consortium/Icepack/pull/295)
 
 
 **Bug fixes:**
