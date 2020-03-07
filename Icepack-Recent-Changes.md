@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  22 February 2020
+Date of last update:  7 March 2020
 
-By:  T. Craig
+By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.2.0  (Dec 9, 2019)
 
@@ -13,7 +13,8 @@ By:  T. Craig
 **Major changes:**
 
 **Bug fixes:**
-* Update to wave fracture including bug fix [#299](https://github.com/CICE-Consortium/Icepack/pull/299), changes answers for fsd12 cases.
+* Update to wave fracture including bug fix [#299](https://github.com/CICE-Consortium/Icepack/pull/299), changes answers for fsd12 cases
+* Change order of operations in albedo calculation for restart consistency [#303](https://github.com/CICE-Consortium/Icepack/pull/303), does not change answers in standard test cases
 
 **Enhancements:**
 * Add adaptive timestepping for FSD lateral melt and growth [#298](https://github.com/CICE-Consortium/Icepack/pull/298)
