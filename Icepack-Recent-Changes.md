@@ -19,7 +19,7 @@ By:  T. Craig
 
 **Enhancements:**
 * Add adaptive timestepping for FSD lateral melt and growth [#298](https://github.com/CICE-Consortium/Icepack/pull/298)
-* Update machines/compilers [#295](https://github.com/CICE-Consortium/Icepack/pull/295), for cori [#304](https://github.com/CICE-Consortium/Icepack/pull/304)
+* Update machines/compilers for izumi [#295](https://github.com/CICE-Consortium/Icepack/pull/295), for cori [#304](https://github.com/CICE-Consortium/Icepack/pull/304)
 * Add laptop/linux capability via conda [#296](https://github.com/CICE-Consortium/Icepack/pull/296)
 * Fix nt_zbgc_frac and n_aero initialization in icepack driver [#300](https://github.com/CICE-Consortium/Icepack/pull/300) [#302](https://github.com/CICE-Consortium/Icepack/pull/302)
 
