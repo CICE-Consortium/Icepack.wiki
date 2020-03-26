@@ -11,7 +11,7 @@ A guide to the [directory structure](https://github.com/CICE-Consortium/Icepack/
 ## _File Availability:_
 File name | size | download link | compatible version | date added(+)/ deprecated(-) | file description |
 ----|:---:|:---:|:---:|:---:|:---:|
-| All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz) | All | | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#forcing-files) |
+| All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz) | All | | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
 
 ### Naming standards
 For any new files that will be added to the Icepack Input Data files, please note the following: 
@@ -60,4 +60,4 @@ Measurements from the N-ICE (2015 field experiment.
 ## _**SHEBA:**_
 A monthly climatology based on [Lindsay 1998], and default values representative of winter, spring and summer.
 
-_Lindsay, R.W. (1998). Temporal Variability of the Energy Balance of Thick Arctic Pack Ice. Journal of Climate. https://doi.org/10.1175/1520-0442(1998)011<0313:TVOTEB>2.0.CO;2
+_Lindsay, R.W. (1998). Temporal Variability of the Energy Balance of Thick Arctic Pack Ice. Journal of Climate. https://doi.org/10.1175/1520-0442(1998)011<0313:TVOTEB>2.0.CO;2_
