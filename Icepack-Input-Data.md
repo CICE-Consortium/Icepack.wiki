@@ -49,7 +49,7 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
 There are currently five types of data, described below. Forcing fields that are unavailable in a chosen data file take default values for the season set in namelist.
 
 ## _**CFS:**_
-Output from the[CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset for 2015.
+Output from the [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) dataset for 2015.
 
 ## _**ISPOL 2004:**_
 Measurements from the Ice Station Polarstern (2004) field experiment.
