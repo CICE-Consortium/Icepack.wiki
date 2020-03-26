@@ -1,0 +1,20 @@
+```
+inputdata = '/glade/p/cesm/pcwg_dev/'  
+   ICEPACK_data/
+       forcing/
+         CFS/
+           cfsv2_2015_220_70_01hr.nc
+           cfsv2_2015_220_70_01hr.txt
+         ISPOL_2004/            
+           ISPOL_atm_forcing_05092018.txt
+           ISPOL_atm_forcing.txt
+           nutrients_daily_ISPOL_WOA_field3.txt
+           pop_frc.gx1v3.051202_but_hblt_from_010815_ispol.txt
+         NICE_2015/            
+           NICE_atm_forcing_05092018.txt
+           NICE_atm_forcing.txt
+           nutrients_daily_ISPOL_WOA_field3.txt
+           oceanmixed_daily_3.txt
+        SHEBA
+           open_clos_lindsay.dat
+```
