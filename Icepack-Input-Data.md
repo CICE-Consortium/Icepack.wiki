@@ -54,7 +54,7 @@ Output from the [CFSRv2](https://www.ncdc.noaa.gov/data-access/model-data/model-
 Measurements from the Ice Station Polarstern (2004) field experiment.
 
 ## _**NICE 2015:**_
-Measurements from the N-ICE (2015 field experiment.
+Measurements from the N-ICE (2015) field experiment.
 
 ## _**SHEBA:**_
 A monthly climatology based on [Lindsay 1998], and default values representative of winter, spring and summer.
