@@ -9,7 +9,7 @@ A guide to the [directory structure](https://github.com/CICE-Consortium/Icepack/
 ## _File Availability:_
 File name | size | download link | compatible version | date added(+)/ deprecated(-) | file description |
 ----|:---:|:---:|:---:|:---:|:---:|
-| All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data.tar.gz) | All | | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
+| All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data-20200326.tar.gz) | All | | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
 
 ### Naming standards
 For any new files that will be added to the Icepack Input Data files, please note the following: 
