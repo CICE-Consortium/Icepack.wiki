@@ -7,9 +7,9 @@ The ASCII files provided contain various atmospheric and/or oceanic forcing fiel
 A guide to the [directory structure](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#directory-structure) of the Icepack input data is also available. Tar files provided below will automatically unpack with this structure.
 
 ## _File Availability:_
-File name | size | DOI and download link | date added(+)/ deprecated(-) | compatible code versions | file description |
+File name | size | DOI and download link | compatible code versions | date added(+)/ deprecated(-) | file description |
 ----|:---:|:---:|:---:|:---:|:---:|
-| All Icepack Forcing Data | 0.45 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728287.svg)](https://doi.org/10.5281/zenodo.3728287) |  | All | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
+| All Icepack Forcing Data | 0.45 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728287.svg)](https://doi.org/10.5281/zenodo.3728287) | All |  | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
 <!---| OLD FTP LINK: All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data-20200326.tar.gz) |  | All | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |--->
 
 ### Naming standards
