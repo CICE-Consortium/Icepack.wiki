@@ -1,5 +1,3 @@
-**IN DEVELOPMENT! PAGE NOT NOT OPERATIONAL**
-
 # Forcing Data
 
 The near surface data required for testing Icepack at a single point have been published on Zenodo and can be found at the path listed for each dataset. Details about each dataset can be found at the link following the Zenodo DOI.
