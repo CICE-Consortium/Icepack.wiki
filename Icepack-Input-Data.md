@@ -69,7 +69,7 @@ Further details about the different forcing datasets and how to choose the appro
 
 ## _**CFS:**_
 
-Hourly atmospheric forcing from the National Centers for Environmental Prediction’s (NCEP) Climate Forecast System, version 2 [CFSv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2) (Saha and coauthors, 2014) were utilized to generate a one-year time series for Icepack testing. These data were used to create the annual cycle at a point in the Beaufort Sea (70N, 220W) for the period of January 1 00:00UTC - December 31 23:00UTC, 2015. This dataset can be used to run for several years to reach equilibrium of the annual cycle.
+Hourly atmospheric forcing from the National Centers for Environmental Prediction’s (NCEP) Climate Forecast System, version 2 ([CFSv2](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/climate-forecast-system-version2-cfsv2); Saha and coauthors, 2014) were utilized to generate a one-year time series for Icepack testing. These data were used to create the annual cycle at a point in the Beaufort Sea (70N, 220W) for the period of January 1 00:00UTC - December 31 23:00UTC, 2015. This dataset can be used to run for several years to reach equilibrium of the annual cycle.
 
 Atmospheric forcing fields consist of 2-m air temperature (TEMP2M; K), specific humidity (SPECHUM; kg/kg), 10-m wind velocity in the x and y directions (WNDU10 and WNDV10; m/s), downward solar radiation (DSWSFC; 𝑊/𝑚2), downward longwave radiation (DLWSFC; 𝑊/𝑚2), and precipitation (PRECIP; 𝑘𝑔/𝑚2/𝑠). Icepack’s boundary layer calculation is used to derive sensible and latent heat fluxes.
 
