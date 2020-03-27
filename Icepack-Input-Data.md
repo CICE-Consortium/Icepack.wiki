@@ -112,6 +112,6 @@ https://atmos.washington.edu/~bitz/column_model/notes_forcing_data
 
 ## Climatological
 
-Monthly climatological atmospheric forcing are available, but are not a required file to download. These data are based on [Lindsay, 1998] and have default values representative of winter, spring and summer.
+Monthly climatological atmospheric forcing are available, but are not a required file to download. These data are based on (Lindsay, 1998) and have default values representative of winter, spring and summer.
 
 _Lindsay, R.W. (1998). Temporal Variability of the Energy Balance of Thick Arctic Pack Ice. Journal of Climate. https://doi.org/10.1175/1520-0442(1998)011<0313:TVOTEB>2.0.CO;2_
