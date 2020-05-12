@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  9 April 2020
+Date of last update:  12 May 2020
 
 By:  E. Hunke
 
@@ -13,6 +13,7 @@ By:  E. Hunke
 **Major changes:**
 
 * Add water isotopes as diagnostic tracers [#307](https://github.com/CICE-Consortium/CICE/pull/307)
+* Add code coverage capability [#313](https://github.com/CICE-Consortium/CICE/pull/313), [#314](https://github.com/CICE-Consortium/CICE/pull/314)
 
 **Bug fixes:**
 
