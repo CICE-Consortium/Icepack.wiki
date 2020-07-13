@@ -6,7 +6,7 @@ Icepack is licensed for use through the CICE Consortium.
 
 ## Releases  
 
-[Icepack Version Index](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)   
+[Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table)   
 Numbered Icepack releases, including documentation.  Each release is available as branches in this repository or as tarballs.
 
 [Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-changes)    
