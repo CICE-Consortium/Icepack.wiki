@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  28 July 2020
+Date of last update:  13 Aug 2020
 
 By:  T. Craig
 
@@ -18,7 +18,8 @@ By:  T. Craig
 
 **Enhancements:**
 
-* Add shortwave redistribution option including sw_redist, sw_frac, and sw_dtemp namelist [#326](https://github.com/CICE-Consortium/Icepack/pull/326).  **This could change answers, but proper namelist settings should recover bit-for-bit results**.  Users should review the new settings.  Prior to this update, sw_redist was turned on automatically for (bl99) thermodynamics and turned off for mushy thermodynamics.  By default, sw_redist is false (off) for all thermodynamics settings now.
+* Update and Document C Preprocessor (CPP) flags.  [#329](https://github.com/CICE-Consortium/Icepack/pull/329)
+* Add shortwave redistribution option including sw_redist, sw_frac, and sw_dtemp namelist.  **This could change answers, but proper namelist settings should recover bit-for-bit results**.  Users should review the new settings.  Prior to this update, sw_redist was turned on automatically for (bl99) thermodynamics and turned off for mushy thermodynamics.  By default, sw_redist is false (off) for all thermodynamics settings now.  [#326](https://github.com/CICE-Consortium/Icepack/pull/326)
 * Add fswthru as four components [#320](https://github.com/CICE-Consortium/Icepack/pull/320)  
 * Add MACHINFO and ENVINFO [#323](https://github.com/CICE-Consortium/Icepack/pull/323)
 * Add lcov code coverage tool [#324](https://github.com/CICE-Consortium/Icepack/pull/324)
