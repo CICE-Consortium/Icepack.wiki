@@ -14,7 +14,7 @@ By:  T. Craig
 
 **Bug fixes:**
 * Fix aerosol tracer bug [#330](https://github.com/CICE-Consortium/Icepack/pull/330).  This fixes a bug in the old aerosol scheme (tr_aero).  Some quantities were divided by aice and should not have been.  **This will changes answers for some configurations with tr_aero=.true.**
-* Fix snow melt bug [#328](https://github.com/CICE-Consortium/Icepack/pull/328).  This fixes a bug in the thermodynamics.  When the sea ice completely melts away, the final little bit of snow melt was not added to the melts array.  **This will probably change answers for most users, but not science**.
+* Fix snow melt bug [#328](https://github.com/CICE-Consortium/Icepack/pull/328).  This fixes a bug in the thermodynamics.  When the sea ice completely melts away, the final little bit of snow melt was not added to the melts array.  **This will probably change answers for most cases, but not science**.
 
 **Enhancements:**
 
