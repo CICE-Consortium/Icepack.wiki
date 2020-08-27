@@ -1,4 +1,4 @@
-version | release page | repository | documentation | DOI | test results and sample output | 
+version    | release page | repository | documentation | DOI | test results and sample output | 
 ----|:---:|:---:|:---:|---|---|
 | **master** |  | [repo](https://github.com/CICE-Consortium/Icepack) | [html](http://cice-consortium-icepack.readthedocs.io/en/master/), [pdf](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf)  |    |
 | **Icepack1.2.3**<br>2020-Aug-27| [release](https://github.com/CICE-Consortium/Icepack/releases/tag/Icepack1.2.3) | [repo](https://github.com/CICE-Consortium/Icepack/tree/Icepack1.2.3) | [html](http://cice-consortium-icepack.readthedocs.io/en/icepack1.2.3/), [pdf](https://media.readthedocs.org/pdf/cice-consortium-icepack/icepack1.2.3/cice-consortium-icepack.pdf)  |   TBD | [tests](https://github.com/CICE-Consortium/Test-Results/wiki/Icepack1.2.2), [output](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-1.0.0-Sample-output)|
