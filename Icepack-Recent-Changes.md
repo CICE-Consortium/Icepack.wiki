@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  27 Aug 2020
+Date of last update:  23 Nov 2020
 
 By:  T. Craig
 
@@ -10,3 +10,12 @@ By:  T. Craig
 
 ## 
 
+**Major changes:**
+
+**Bug fixes:**
+
+**Enhancements:**
+
+**Documentation:**
+
+Fix ice strength documentation, [#336](https://github.com/CICE-Consortium/Icepack/pull/336)
