@@ -18,5 +18,5 @@ By:  T. Craig
 
 **Documentation:**
 
-Fix ice strength documentation [#336](https://github.com/CICE-Consortium/Icepack/pull/336)
-Fix journal reference [#339](https://github.com/CICE-Consortium/Icepack/pull/339)
+- Fix ice strength documentation [#336](https://github.com/CICE-Consortium/Icepack/pull/336)
+- Fix journal reference [#339](https://github.com/CICE-Consortium/Icepack/pull/339)
