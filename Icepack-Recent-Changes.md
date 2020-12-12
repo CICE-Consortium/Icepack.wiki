@@ -19,8 +19,8 @@ By:  T. Craig
 
 **Enhancements:**
 
-- Add hfrazilmin and floediam variables to icepack_parameter settings and to the icepack driver.  [#342](https://github.com/CICE-Consortium/Icepack/pull/342)
 - Move sw_redist, sw_frac, sw_dtemp from the thermo namelist to the shortwave namelist in the icepack driver.  **This could cause some problems for old icepack namelist files.** [#343](https://github.com/CICE-Consortium/Icepack/pull/343)
+- Add hfrazilmin and floediam variables to icepack_parameter settings and to the icepack driver.  [#342](https://github.com/CICE-Consortium/Icepack/pull/342)
 
 **Documentation:**
 
