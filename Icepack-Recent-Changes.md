@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  23 Nov 2020
+Date of last update:  11 Dec 2020
 
 By:  T. Craig
 
@@ -15,11 +15,12 @@ By:  T. Craig
 **Bug fixes:**
 
 - Remove duplicate definition of floeshape and set it to 0.66.  Prior versions had it set to 0.666 in fsd and 0.66 outside fsd.  **This changes answers but only affect the results of the fsd cases**.  [#342](https://github.com/CICE-Consortium/Icepack/pull/342)
-- Fix bug in atmo_boundary_layer in the iteration of Z/L, ustar, tstar, and qstar.  **This may change results slightly** and does so in some of the test cases.  The fixes the convergence check.  [#341](https://github.com/CICE-Consortium/Icepack/pull/341)
+- Fix bug in atmo_boundary_layer in the iteration of Z/L, ustar, tstar, and qstar.  **This may change results slightly** and does so in some of the test cases.  This fixes the convergence check.  [#341](https://github.com/CICE-Consortium/Icepack/pull/341)
 
 **Enhancements:**
 
 - Add hfrazilmin and floediam variables to icepack_parameter settings and to the icepack driver.  [#342](https://github.com/CICE-Consortium/Icepack/pull/342)
+- Move sw_redist, sw_frac, sw_dtemp from the thermo namelist to the shortwave namelist in the icepack driver.  **This could cause some problems for old icepack namelist files.** [#343](https://github.com/CICE-Consortium/Icepack/pull/343)
 
 **Documentation:**
 
