@@ -15,7 +15,7 @@ By:  T. Craig
 
 **Enhancements:**
 - Move shortwave absorbed in negligible snow layers to surface. [#355](https://github.com/CICE-Consortium/Icepack/pull/355) 
-- Add abort in ITD for rare case where (hicen_init(n+1) - hicen_init(n)) <= 0) [#337](https://github.com/CICE-Consortium/Icepack/pull/337 
+- Add abort in ITD for rare case where (hicen_init(n+1) - hicen_init(n)) <= 0) [#337](https://github.com/CICE-Consortium/Icepack/pull/337) 
 - Modify error tolerance for rare mush thermo failure. [#352](https://github.com/CICE-Consortium/Icepack/pull/352)
 - Adjust emissivity to 0.985, set default NBGCLYR=1. [#348](https://github.com/CICE-Consortium/Icepack/pull/348)
 - Add test for zsalinity parameterization [#344](https://github.com/CICE-Consortium/Icepack/pull/344)
