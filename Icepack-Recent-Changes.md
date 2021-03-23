@@ -20,7 +20,7 @@ By:  T. Craig
 - Adjust emissivity to 0.985, set default NBGCLYR=1. [#348](https://github.com/CICE-Consortium/Icepack/pull/348)
 - Add test for zsalinity parameterization [#344](https://github.com/CICE-Consortium/Icepack/pull/344)
 - Add automated Github Actions testing on Pull Requests and Pushes to master and releases [#347](https://github.com/CICE-Consortium/Icepack/pull/347)
-- Port to compy [#353](https://github.com/CICE-Consortium/Icepack/pull/353), [#356](https://github.com/CICE-Consortium/Icepack/pull/356)
+- Port to Compy [#353](https://github.com/CICE-Consortium/Icepack/pull/353), [#356](https://github.com/CICE-Consortium/Icepack/pull/356)
 
 **Documentation:**
 - Update documentation on addition diagnostic output. [#331](https://github.com/CICE-Consortium/Icepack/pull/331) 
