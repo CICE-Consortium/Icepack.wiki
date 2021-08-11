@@ -9,6 +9,7 @@ By:  E. Hunke
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.2.5  (Apr 7, 2021)
 
 **New features**
+* advanced snow physics [#360](https://github.com/CICE-Consortium/Icepack/pull/360)
 * support for staggered atmospheric levels [#364](https://github.com/CICE-Consortium/Icepack/pull/364)
 
 **Upgrades**
