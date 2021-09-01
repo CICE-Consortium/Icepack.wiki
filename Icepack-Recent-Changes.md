@@ -8,12 +8,12 @@ By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.2.5  (Apr 7, 2021)
 
-** Major Changes **
+**Major Changes**
 * advanced snow physics [#360](https://github.com/CICE-Consortium/Icepack/pull/360)
 
-** Bug fixes **
+**Bug fixes**
 
-** Enhancements **
+**Enhancements**
 * add primitive netcdf history capability [#368](https://github.com/CICE-Consortium/Icepack/pull/368)
 * support for staggered atmospheric levels [#364](https://github.com/CICE-Consortium/Icepack/pull/364)
 * update namelist reading to allow arbitrary order of namelist groups [#369](https://github.com/CICE-Consortium/Icepack/pull/369)
@@ -22,7 +22,7 @@ By:  E. Hunke
 * machine ports [#363](https://github.com/CICE-Consortium/Icepack/pull/363), [#367](https://github.com/CICE-Consortium/Icepack/pull/367)
 * clean up continuation lines [#365](https://github.com/CICE-Consortium/Icepack/pull/365)
 
-** Documentation **
+**Documentation**
 * update version number to 1.3.0 [#370](https://github.com/CICE-Consortium/Icepack/pull/370)
 * update documentation for conda package updates [#369](https://github.com/CICE-Consortium/Icepack/pull/369)
 
