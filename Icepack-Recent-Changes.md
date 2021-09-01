@@ -10,9 +10,12 @@ By:  E. Hunke
 
 **New features**
 * advanced snow physics [#360](https://github.com/CICE-Consortium/Icepack/pull/360)
+* add primitive netcdf history capability [#368](https://github.com/CICE-Consortium/Icepack/pull/368)
 * support for staggered atmospheric levels [#364](https://github.com/CICE-Consortium/Icepack/pull/364)
 
 **Upgrades**
+* update version number to 1.3.0 [#370](https://github.com/CICE-Consortium/Icepack/pull/370)
+* update namelist reading to allow arbitrary order of namelist groups [#369](https://github.com/CICE-Consortium/Icepack/pull/369)
 * optionally compute dragio from under-ice roughness [#366](https://github.com/CICE-Consortium/Icepack/pull/366)
 * update .gitattributes [#362](https://github.com/CICE-Consortium/Icepack/pull/362)
 * machine ports [#363](https://github.com/CICE-Consortium/Icepack/pull/363), [#367](https://github.com/CICE-Consortium/Icepack/pull/367)
