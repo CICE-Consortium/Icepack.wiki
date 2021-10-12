@@ -14,10 +14,11 @@ By:  T. Craig
 
 **Enhancements**
 
-* Update sensible and latent heat bulk formula options set by atmbndy_in.  Valid values are similarity (aka default), mixed, and constant.  (https://github.com/CICE-Consortium/Icepack/pull/371)
+* Update sensible and latent heat bulk formula options set by atmbndy_in.  Valid values are similarity (aka default), mixed, and constant. Update documentation (https://github.com/CICE-Consortium/Icepack/pull/371)
 
 **Documentation**
 
+* Update README.md to reflect change of default branch name from master to main in Github repository.
 * Update Roberts et al 2019 reference (https://github.com/CICE-Consortium/Icepack/pull/372)
 
 ## 
