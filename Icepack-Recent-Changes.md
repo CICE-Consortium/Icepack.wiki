@@ -24,7 +24,7 @@ By:  T. Craig
 **Documentation**
 
 * Update documentation [#374](https://github.com/CICE-Consortium/Icepack/pull/374)
-* Update version and copyright [#386](https://github.com/CICE-Consortium/Icepack/pull/386)
+* Update version and copyright [#386](https://github.com/CICE-Consortium/Icepack/pull/386), [#387](https://github.com/CICE-Consortium/Icepack/pull/387)
 * Update README.md to reflect change of default branch name from master to main in Github repository [#374](https://github.com/CICE-Consortium/Icepack/pull/374)
 * Update Roberts et al 2019 reference [#372](https://github.com/CICE-Consortium/Icepack/pull/372)
 
