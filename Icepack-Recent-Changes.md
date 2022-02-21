@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  11 Oct 2021
+Date of last update:  21 Feb 2022
 
 By:  T. Craig
 
@@ -12,13 +12,20 @@ By:  T. Craig
 
 **Bug fixes**
 
+* Switch relative call location of frzmlt_bottom_lateral and neutral_drag_coeffs in order to update CDN_ocn before it is used (https://github.com/CICE-Consortium/Icepack/pull/381)
+
 **Enhancements**
 
+* Update namelist reading to allow namelist groups to be read in any order (https://github.com/CICE-Consortium/Icepack/pull/379),(https://github.com/CICE-Consortium/Icepack/pull/382)
+* Fix output formatting to avoid conversion errors (https://github.com/CICE-Consortium/Icepack/pull/378)
+* Add logical statement to avoid use of undefined values in meltsliq (https://github.com/CICE-Consortium/Icepack/pull/376)
 * Update sensible and latent heat bulk formula options set by atmbndy_in.  Valid values are similarity (aka default), mixed, and constant. Update documentation (https://github.com/CICE-Consortium/Icepack/pull/371)
 
 **Documentation**
 
-* Update README.md to reflect change of default branch name from master to main in Github repository.
+* Update documentation ((https://github.com/CICE-Consortium/Icepack/pull/374)
+* Update version and copyright (https://github.com/CICE-Consortium/Icepack/pull/386)
+* Update README.md to reflect change of default branch name from master to main in Github repository (https://github.com/CICE-Consortium/Icepack/pull/374)
 * Update Roberts et al 2019 reference (https://github.com/CICE-Consortium/Icepack/pull/372)
 
 ## 
