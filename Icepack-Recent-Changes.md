@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  21 Feb 2022
+Date of last update:  4 Aug 2022
 
 By:  T. Craig
 
@@ -10,13 +10,19 @@ By:  T. Craig
 
 **Major Changes**
 
+* Deprecate 0-layer thermodynamics [#394](https://github.com/CICE-Consortium/Icepack/pull/394)
+* Deprecate CESM melt ponds [#393](https://github.com/CICE-Consortium/Icepack/pull/393)
+
 **Bug fixes**
 
 **Enhancements**
 
+* Update machine files for cori [#395](https://github.com/CICE-Consortium/Icepack/pull/395)
+
 **Documentation**
 
-* Update documentation [#XXX](https://github.com/CICE-Consortium/Icepack/pull/XXX)
+* Update version [#396](https://github.com/CICE-Consortium/Icepack/pull/396)
+* Update documentation [#396](https://github.com/CICE-Consortium/Icepack/pull/396)
 
 ## 
 
