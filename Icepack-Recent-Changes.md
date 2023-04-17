@@ -22,8 +22,8 @@ By:  E. Hunke
 
 * Refactor implementation of optional arguments for isotopes, snwgrain, therm1 and therm2 as well as some optional outputs in Icepack public interfaces.  [#423](https://github.com/CICE-Consortium/Icepack/pull/423), [#429](https://github.com/CICE-Consortium/Icepack/pull/429)
 * Add support for netCDF restart files, update history and restart format control [#427](https://github.com/CICE-Consortium/Icepack/pull/427)
-* Add icepack_chkoptargflag function [#423](https://github.com/CICE-Consortium/Icepack/pull/423)
-* Check allocation of snow aging tables better [#428](https://github.com/CICE-Consortium/Icepack/pull/428), [#434](https://github.com/CICE-Consortium/Icepack/pull/434)
+* Add icepack_chkoptargflag function [#423](https://github.com/CICE-Consortium/Icepack/pull/423), [#434](https://github.com/CICE-Consortium/Icepack/pull/434)
+* Check allocation of snow aging tables better [#428](https://github.com/CICE-Consortium/Icepack/pull/428)
 * Clean up some intent statements, clean up public interface declarations [#429](https://github.com/CICE-Consortium/Icepack/pull/429)
 * Shift a few left-over print statements to use the icepack warning infrastructure [#424](https://github.com/CICE-Consortium/Icepack/pull/424)
 * Add support for netCDF with conda_linux [#425](https://github.com/CICE-Consortium/Icepack/pull/425)
