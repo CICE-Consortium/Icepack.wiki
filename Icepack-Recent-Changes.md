@@ -27,7 +27,6 @@ By:  E. Hunke
 * Clean up some intent statements, clean up public interface declarations [#429](https://github.com/CICE-Consortium/Icepack/pull/429)
 * Shift a few left-over print statements to use the icepack warning infrastructure [#424](https://github.com/CICE-Consortium/Icepack/pull/424)
 * Add support for netCDF with conda_linux [#425](https://github.com/CICE-Consortium/Icepack/pull/425)
-* Update CESM_COUPLED logic in icepack_orbital [#421](https://github.com/CICE-Consortium/Icepack/pull/421)
 
 **Documentation**
 
