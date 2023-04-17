@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  16 Apr 2023
+Date of last update:  17 Apr 2023
 
-By:  T. Craig
+By:  E. Hunke
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.3.3  (Dec 9, 2022)
 
@@ -17,6 +17,7 @@ By:  T. Craig
 * Update the fsd lateral heat flux computation and fix bug in the welding scheme. [#424](https://github.com/CICE-Consortium/Icepack/pull/424) **This changes answers for fsd configurations**.
 * Fix bug in history file output related to fsd. [#421](https://github.com/CICE-Consortium/Icepack/pull/421).  This does not change model results.
 * Fix bug in start time for netCDF history output [#426](https://github.com/CICE-Consortium/Icepack/pull/426).  This does not change model results.
+* Add missing use statement in CESMCOUPLED region [#434](https://github.com/CICE-Consortium/Icepack/pull/434).  This does not change model results, but allows it to compile for CESMCOUPLED cases.
 
 **Enhancements**
 
