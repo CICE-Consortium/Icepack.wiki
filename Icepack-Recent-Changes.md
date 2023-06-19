@@ -2,19 +2,21 @@
  
 ## 
 
-Date of last update:  17 Apr 2023
+Date of last update:  19 June 2023
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.3.3  (Dec 9, 2022)
 
 
 **Major Changes**
 
+
 **Bug fixes**
 
+* Fix ice area inconsistency under convergence in single column mode [#433](https://github.com/CICE-Consortium/Icepack/pull/433).  **This changes answers in standalone Icepack, but not in CICE**.
 * Fix bug in snow sublimation in icepack_therm_vertical [#428](https://github.com/CICE-Consortium/Icepack/pull/428).  **This changes answers for snwgrain configurations**.
-* Update the fsd lateral heat flux computation and fix bug in the welding scheme. [#424](https://github.com/CICE-Consortium/Icepack/pull/424) **This changes answers for fsd configurations**.
+* Update the fsd lateral heat flux computation and fix bug in the welding scheme. [#424](https://github.com/CICE-Consortium/Icepack/pull/424) [#435](https://github.com/CICE-Consortium/Icepack/pull/435) **This changes answers for fsd configurations**.
 * Fix bug in history file output related to fsd. [#421](https://github.com/CICE-Consortium/Icepack/pull/421).  This does not change model results.
 * Fix bug in start time for netCDF history output [#426](https://github.com/CICE-Consortium/Icepack/pull/426).  This does not change model results.
 
@@ -27,11 +29,12 @@ By:  E. Hunke
 * Clean up some intent statements, clean up public interface declarations [#429](https://github.com/CICE-Consortium/Icepack/pull/429)
 * Shift a few left-over print statements to use the icepack warning infrastructure [#424](https://github.com/CICE-Consortium/Icepack/pull/424)
 * Add support for netCDF with conda_linux [#425](https://github.com/CICE-Consortium/Icepack/pull/425)
+* Update icepack_write_parameters and add call in Icepack [#436](https://github.com/CICE-Consortium/Icepack/pull/436)
 
 **Documentation**
 
-* Updated for new namelist or other clarifications [#427](https://github.com/CICE-Consortium/Icepack/pull/427), [#429](https://github.com/CICE-Consortium/Icepack/pull/429)
-* Updates needed for compatibility with changes in readthedocs [#432](https://github.com/CICE-Consortium/Icepack/pull/432)
+* Updates for new namelist or other clarifications [#427](https://github.com/CICE-Consortium/Icepack/pull/427), [#429](https://github.com/CICE-Consortium/Icepack/pull/429) [#435](https://github.com/CICE-Consortium/Icepack/pull/435)
+* Updates needed for compatibility with changes in readthedocs [#432](https://github.com/CICE-Consortium/Icepack/pull/432), [#437](https://github.com/CICE-Consortium/Icepack/pull/437)
 
 
 ## 
