@@ -40,8 +40,8 @@ By:  T. Craig
 **Documentation**
 
 * Explicitly turn on pdf generation in readthedocs [#438](https://github.com/CICE-Consortium/Icepack/pull/438)
-* Updates for new namelist or other clarifications [#427](https://github.com/CICE-Consortium/Icepack/pull/427), [#429](https://github.com/CICE-Consortium/Icepack/pull/429) [#435](https://github.com/CICE-Consortium/Icepack/pull/435)
-* Updates needed for compatibility with changes in readthedocs [#432](https://github.com/CICE-Consortium/Icepack/pull/432), [#437](https://github.com/CICE-Consortium/Icepack/pull/437)
+* Updates needed for compatibility with changes in readthedocs [#432](https://github.com/CICE-Consortium/Icepack/pull/432)
+* Update documentation [#427](https://github.com/CICE-Consortium/Icepack/pull/427), [#429](https://github.com/CICE-Consortium/Icepack/pull/429), [#433](https://github.com/CICE-Consortium/Icepack/pull/433), [#435](https://github.com/CICE-Consortium/Icepack/pull/435), [#437](https://github.com/CICE-Consortium/Icepack/pull/437), [#440](https://github.com/CICE-Consortium/Icepack/pull/440), [#443](https://github.com/CICE-Consortium/Icepack/pull/443), [#448](https://github.com/CICE-Consortium/Icepack/pull/448)
 
 
 ## 
