@@ -39,6 +39,7 @@ By:  T. Craig
 
 **Documentation**
 
+* Update version, License, Copyright date [#457](https://github.com/CICE-Consortium/Icepack/pull/457)
 * Explicitly turn on pdf generation in readthedocs [#438](https://github.com/CICE-Consortium/Icepack/pull/438)
 * Updates needed for compatibility with changes in readthedocs [#432](https://github.com/CICE-Consortium/Icepack/pull/432)
 * Update documentation [#427](https://github.com/CICE-Consortium/Icepack/pull/427), [#429](https://github.com/CICE-Consortium/Icepack/pull/429), [#433](https://github.com/CICE-Consortium/Icepack/pull/433), [#435](https://github.com/CICE-Consortium/Icepack/pull/435), [#437](https://github.com/CICE-Consortium/Icepack/pull/437), [#440](https://github.com/CICE-Consortium/Icepack/pull/440), [#443](https://github.com/CICE-Consortium/Icepack/pull/443), [#448](https://github.com/CICE-Consortium/Icepack/pull/448)
