@@ -17,15 +17,15 @@ By:  T. Craig
 * Correct thin ice/snow treatment of enthalpy and other tracers.  [#454](https://github.com/CICE-Consortium/Icepack/pull/454).  **This changes answers in CICE (QC passes) but not Icepack**
 * Fix ice area inconsistency under convergence in single column mode [#433](https://github.com/CICE-Consortium/Icepack/pull/433).  **This changes answers in standalone Icepack but not in CICE**.
 * Fix bug in snow sublimation in icepack_therm_vertical [#428](https://github.com/CICE-Consortium/Icepack/pull/428).  Fix bug in smicen and smliqn calculation in thermo_vertical [#449](https://github.com/CICE-Consortium/Icepack/pull/449). **This changes answers for snwgrain configurations**.
-* Update the fsd lateral heat flux computation and fix bug in the welding scheme. [#424](https://github.com/CICE-Consortium/Icepack/pull/424) [#435](https://github.com/CICE-Consortium/Icepack/pull/435) **This changes answers for fsd configurations**.
-* Fix bug in history file output related to fsd. [#421](https://github.com/CICE-Consortium/Icepack/pull/421).  This does not change model results.
+* Update the FSD lateral heat flux computation and fix bug in the welding scheme. [#424](https://github.com/CICE-Consortium/Icepack/pull/424) [#435](https://github.com/CICE-Consortium/Icepack/pull/435) **This changes answers for FSD configurations**.
+* Fix bug in history file output related to FSD. [#421](https://github.com/CICE-Consortium/Icepack/pull/421).  This does not change model results.
 * Fix bug in start time for netCDF history output [#426](https://github.com/CICE-Consortium/Icepack/pull/426).  This does not change model results.
 * Update hsn_new(1) computation in snow_redist.  This does not change model results.
 
 **Enhancements**
 
 * Update snow physics logic control [#449](https://github.com/CICE-Consortium/Icepack/pull/449)
-* Refactor implementation of optional arguments for isotopes, snwgrain, therm1 and therm2 as well as some optional outputs in Icepack public interfaces [#423](https://github.com/CICE-Consortium/Icepack/pull/423), [#429](https://github.com/CICE-Consortium/Icepack/pull/429).  Update fsd arguments, convert them to optional [#440](https://github.com/CICE-Consortium/Icepack/pull/440).  Clean up optional argument attributes and update optional argument documentation [#443](https://github.com/CICE-Consortium/Icepack/pull/443).
+* Refactor implementation of optional arguments for isotopes, snwgrain, therm1 and therm2 as well as some optional outputs in Icepack public interfaces [#423](https://github.com/CICE-Consortium/Icepack/pull/423), [#429](https://github.com/CICE-Consortium/Icepack/pull/429).  Update FSD arguments, convert them to optional [#440](https://github.com/CICE-Consortium/Icepack/pull/440).  Clean up optional argument attributes and update optional argument documentation [#443](https://github.com/CICE-Consortium/Icepack/pull/443).
 * Add icepack_chkoptargflag function [#423](https://github.com/CICE-Consortium/Icepack/pull/423), [#434](https://github.com/CICE-Consortium/Icepack/pull/434)
 * Add support for netCDF restart files, update history and restart format control [#427](https://github.com/CICE-Consortium/Icepack/pull/427)
 * Deprecate zsalinity [#448](https://github.com/CICE-Consortium/Icepack/pull/448)
