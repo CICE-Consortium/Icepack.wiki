@@ -36,7 +36,7 @@ By:  T. Craig
 **Enhancements**
 
 - Generalize the logic for coupling frazil ice.  Add namelist cpl_frazil and add update_ocn_f to icepack_parameters. [#458](https://github.com/CICE-Consortium/Icepack/pull/458)
-- Update the implementation of the rsnw interpolation in dEdd shortwave code, add new methods shortwave_search, add support for 5-band test data, and update the 5-band interpolation to be linear (**Non-climate answer changing for shortwave='dEdd_snicar_ad'**) [#472](https://github.com/CICE-Consortium/Icepack/pull/472)
+- Update the implementation of the rsnw interpolation in dEdd shortwave code, add new methods shortwave_search, add support for 5-band test data, and update the 5-band interpolation to be linear (**Non-climate answer changing for shortwave='dEdd_snicar_ad', passes QC**) [#472](https://github.com/CICE-Consortium/Icepack/pull/472)
 - Add icepack parameter tscale_pnd_drain, sets the timescale (in days) for macroscopic drainage when using mushy thermodynamics.  [#462](https://github.com/CICE-Consortium/Icepack/pull/462)
 - Update picard_nonconvergence diagnostics [#464](https://github.com/CICE-Consortium/Icepack/pull/464)
 - Add readthedocs yaml for documentation building [#466](https://github.com/CICE-Consortium/Icepack/pull/466)
