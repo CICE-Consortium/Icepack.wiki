@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  26 Oct 2023
+Date of last update:  27 Oct 2023
 
 By:  T. Craig
 
@@ -31,9 +31,12 @@ By:  T. Craig
 
 **Bug fixes**
 
+- Fix bug in frzmlt_bottom_lateral to limit the amount of heat available for melting [#474](https://github.com/CICE-Consortium/Icepack/pull/474)
+
 **Enhancements**
 
 - Generalize the logic for coupling frazil ice.  Add namelist cpl_frazil and add update_ocn_f to icepack_parameters. [#458](https://github.com/CICE-Consortium/Icepack/pull/458)
+- Update the implementation of the rsnw interpolation in dEdd shortwave code, add new methods shortwave_search, add support for 5-band test data, and update the 5-band interpolation to be linear (**Non-climate answer changing for shortwave='dEdd_snicar_ad'**) [#472](https://github.com/CICE-Consortium/Icepack/pull/472)
 - Add icepack parameter tscale_pnd_drain, sets the timescale (in days) for macroscopic drainage when using mushy thermodynamics.  [#462](https://github.com/CICE-Consortium/Icepack/pull/462)
 - Update picard_nonconvergence diagnostics [#464](https://github.com/CICE-Consortium/Icepack/pull/464)
 - Add readthedocs yaml for documentation building [#466](https://github.com/CICE-Consortium/Icepack/pull/466)
@@ -43,7 +46,8 @@ By:  T. Craig
 
 **Documentation**
 
-- Update documentation [#460](https://github.com/CICE-Consortium/Icepack/pull/460), [#466](https://github.com/CICE-Consortium/Icepack/pull/466), [#470](https://github.com/CICE-Consortium/Icepack/pull/470)
+- Update version [#473](https://github.com/CICE-Consortium/Icepack/pull/473)
+- Update documentation [#460](https://github.com/CICE-Consortium/Icepack/pull/460), [#466](https://github.com/CICE-Consortium/Icepack/pull/466), [#470](https://github.com/CICE-Consortium/Icepack/pull/470), [#473](https://github.com/CICE-Consortium/Icepack/pull/473)
 
 ## 
 
