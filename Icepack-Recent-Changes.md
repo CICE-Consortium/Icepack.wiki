@@ -12,8 +12,7 @@ By:  T. Craig
 **Major Changes**
 
 - Merge E3SM initial integration branch [#460](https://github.com/CICE-Consortium/Icepack/pull/460), [#468](https://github.com/CICE-Consortium/Icepack/pull/468), [#469](https://github.com/CICE-Consortium/Icepack/pull/469)
-  - update dEdd shortwave and snicar including new hardcoded lookup tables, 3-band and 5-band options, and support for 'dEdd_snicar_ad' as a shortwave option.
-  - Add NO_SNICARHC to turn off large hardcoded 5-band data table during compilation to save compilation time.  That table is only needed with shortwave='dEdd_snicar_ad' when snw_ssp_table='snicar' but is included by default.  
+  - update dEdd shortwave and snicar including new hardcoded lookup tables, 3-band and 5-band options, and support for 'dEdd_snicar_ad' as a shortwave option.  Add NO_SNICARHC to turn off large hardcoded 5-band data table during compilation to save compilation time.  That table is only needed with shortwave='dEdd_snicar_ad' when snw_ssp_table='snicar' but is included by default.  
   - Update modal aerosols (**Changes modal aerosol results in Icepack**)
   - Update public interfaces (**Impacts backward compatibility**)
     - remove nspint public parameters
