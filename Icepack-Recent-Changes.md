@@ -43,6 +43,7 @@ By:  T. Craig
 - Remove unncessary call to icepack_recompute_constants in icepack_query_parameters [#465](https://github.com/CICE-Consortium/Icepack/pull/465)
 - Port to Perlmutter [#467](https://github.com/CICE-Consortium/Icepack/pull/467)
 - Update Derecho inputdata path [#471](https://github.com/CICE-Consortium/Icepack/pull/471)
+- Fix script bug in icepack.launch.csh [#475](https://github.com/CICE-Consortium/Icepack/pull/475)
 
 **Documentation**
 
