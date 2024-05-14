@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  30 Oct 2023
+Date of last update:  13 May 2024
 
 By:  T. Craig
 
@@ -13,10 +13,18 @@ By:  T. Craig
 
 **Bug fixes**
 
+- BL99 thermodyanics fixes.  Correct ks units in dEdd code.  Update enthalpy calculation when temperature is adjusted.  [#476](https://github.com/CICE-Consortium/Icepack/pull/476)
+
 **Enhancements**
+
+- Update usage of optional argument wlat in lateral_melt in icepack_therm_itd.F90.  [#477](https://github.com/CICE-Consortium/Icepack/pull/477)
+- Update conda macos debug flags to avoid compiler issue with -ffpe-trap=invalid.  [#484](https://github.com/CICE-Consortium/Icepack/pull/484)
+- Add gnuplot to the conda environment [#483](https://github.com/CICE-Consortium/Icepack/pull/483)
 
 **Documentation**
 
+- Update Pull Request template to ask for additional information about PR.  [#484](https://github.com/CICE-Consortium/Icepack/pull/484)
+- Add tutorial to User Guide as an Appendix. [#485](https://github.com/CICE-Consortium/Icepack/pull/485)
 
 ## 
 
