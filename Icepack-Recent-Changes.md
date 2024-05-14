@@ -13,7 +13,7 @@ By:  T. Craig
 
 **Bug fixes**
 
-- BL99 thermodyanics fixes.  Correct ks units in dEdd code.  Update enthalpy calculation when temperature is adjusted.  [#476](https://github.com/CICE-Consortium/Icepack/pull/476)  **Could change answers for BL99 thermodynamics**
+- BL99 thermodyanics fixes.  Correct ks units in dEdd code.  Update enthalpy calculation when temperature is adjusted,  **Could change answers for BL99 thermodynamics**.  [#476](https://github.com/CICE-Consortium/Icepack/pull/476)
 
 **Enhancements**
 
