@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  13 May 2024
+Date of last update:  14 May 2024
 
 By:  T. Craig
 
@@ -25,6 +25,7 @@ By:  T. Craig
 
 - Update Pull Request template to ask for additional information about PR.  [#484](https://github.com/CICE-Consortium/Icepack/pull/484)
 - Add tutorial to User Guide as an Appendix. [#485](https://github.com/CICE-Consortium/Icepack/pull/485)
+- Update version and copyright.  [#486](https://github.com/CICE-Consortium/Icepack/pull/486)
 
 ## 
 
