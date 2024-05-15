@@ -6,7 +6,6 @@ This sample output is applicable for the Icepack model releases in which the res
 ## Icepack version 1.4.0
 The x-axis is time (0-10 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
 
-
 * [Icepack version 1.0.0](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-1.0.0-Sample-Output#icepack-version-100)
 * [CICE using Icepack v1.0.0 vs. CICE v.5.1.2](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-1.0.0-Sample-output#cice-results-using-icepack-v100-compared-with-cice-v512)
 
