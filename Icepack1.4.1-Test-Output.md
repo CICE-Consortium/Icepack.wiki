@@ -9,4 +9,5 @@ conda activate icepack
 ../configuration/scripts/tests/timeseries.csh logs/ice_diag.full_ITD.*
 ```
 
-The log files and plots are attached below.
+The standalone Icepack runs 4 different columns (full_ITD, icefree, land, and slab) by default.  Each column uses the same namelist and forcing but different lon/lat locations and different initial conditions.  The log files and "full-ITD" plots from this run are attached below.
+
