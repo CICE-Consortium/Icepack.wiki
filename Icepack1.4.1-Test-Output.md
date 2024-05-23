@@ -11,3 +11,4 @@ conda activate icepack
 
 The standalone Icepack runs 4 different columns (full_ITD, icefree, land, and slab) by default.  Each column uses the same namelist and forcing but different lon/lat locations and different initial conditions.  The log files and "full-ITD" plots from this run are attached below.
 
+[ice_diag.full_ITD.240523-093420.txt](https://github.com/CICE-Consortium/Icepack/files/15420278/ice_diag.full_ITD.240523-093420.txt)
