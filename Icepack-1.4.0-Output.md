@@ -1,9 +1,26 @@
-**The purpose of providing this sample output is for users to verify their configurations and testing relative to the standards case the Consortium runs. It is not intended for publication.**
+This sample output allows users to verify their port.  These results are created from Icepack1.4.1 by running
 
-## Contents
-This sample output is applicable for the Icepack version 1.4.0 and subsequent model releases in which the results are not statistically different from the previous release. When a release has statistically different results, as shown by our testing suite, new sample output will be created for that release.
+```
+./icepack.setup -m conda -e macos --case basecase -s diag1,run1year
+cd basecase
+./icepack.build
+./icepack.submit
+conda activate icepack
+../configuration/scripts/tests/timeseries.csh logs/ice_diag.full_ITD.*
+```
 
-## Icepack version 1.4.0
+The standalone Icepack runs 4 different columns (full_ITD, icefree, land, and slab) by default.  Each column uses the same namelist and forcing but different lon/lat locations and different initial conditions.  The log files and "full-ITD" plots from this run are attached below.
+
+[icepack.bldlog.240523-133907.txt](https://github.com/CICE-Consortium/Icepack/files/15422861/icepack.bldlog.240523-133907.txt)
+[icepack.runlog.240523-133945.txt](https://github.com/CICE-Consortium/Icepack/files/15422863/icepack.runlog.240523-133945.txt)
+[ice_diag.full_ITD.240523-133945.txt](https://github.com/CICE-Consortium/Icepack/files/15422896/ice_diag.full_ITD.240523-133945.txt)
+[ice_diag.icefree.240523-133945.txt](https://github.com/CICE-Consortium/Icepack/files/15422898/ice_diag.icefree.240523-133945.txt)
+[ice_diag.land.240523-133945.txt](https://github.com/CICE-Consortium/Icepack/files/15422902/ice_diag.land.240523-133945.txt)
+[ice_diag.slab.240523-133945.txt](https://github.com/CICE-Consortium/Icepack/files/15422915/ice_diag.slab.240523-133945.txt)
+
+
+Results From Longer Runs
+
 The x-axis is time (0-10 years) and the y-axis is area fraction (0-1) or mean ice thickness (0-5 m).
 
 1. Full ITD solution
