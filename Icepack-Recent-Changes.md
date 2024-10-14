@@ -20,7 +20,7 @@ By:  E. Hunke
 **Enhancements**
 
 * Alternative congelation formulation following Plante et al. 2024 [#494](https://github.com/CICE-Consortium/Icepack/pull/494)
-Update timeseries script plot fonts and titles, add run_testoutput script [#490](https://github.com/CICE-Consortium/Icepack/pull/490)
+* Update timeseries script plot fonts and titles, add run_testoutput script [#490](https://github.com/CICE-Consortium/Icepack/pull/490)
 * Machine ports [#496](https://github.com/CICE-Consortium/Icepack/pull/496), [#501](https://github.com/CICE-Consortium/Icepack/pull/501)
 
 **Documentation**
