@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  9 Oct 2024
+Date of last update:  7 Nov 2024
 
 By:  E. Hunke
 
@@ -16,16 +16,22 @@ By:  E. Hunke
 **Bug fixes**
 
 * BGC update [#497](https://github.com/CICE-Consortium/Icepack/pull/497) fixes bug in subroutine snow_redist computation of hsn_new when nslyr=1
+* Add a check and abort for negative values in the sqrt in computation of Tin in function calculate_Tin_from_qin. [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
 **Enhancements**
 
 * Alternative congelation formulation following Plante et al. 2024 [#494](https://github.com/CICE-Consortium/Icepack/pull/494)
+* Rename two public Icepack subroutines.  Backward compatibility was maintained but we urge users to update their drivers to use the new names.  [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
+    * use icepack_therm_shared  , only: icepack_init_thermo => icepack_init_salinity 
+    * use icepack_therm_shared  , only: icepack_init_trcr => icepack_init_enthalpy 
+
 * Update timeseries script plot fonts and titles, add run_testoutput script [#490](https://github.com/CICE-Consortium/Icepack/pull/490)
-* Machine ports [#496](https://github.com/CICE-Consortium/Icepack/pull/496), [#501](https://github.com/CICE-Consortium/Icepack/pull/501)
+* Machine ports [#496](https://github.com/CICE-Consortium/Icepack/pull/496), [#501](https://github.com/CICE-Consortium/Icepack/pull/501), [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
 **Documentation**
 
 * Update documentation for adding a tracer and the tutorial [#493](https://github.com/CICE-Consortium/Icepack/pull/493)
+* Update comments associated with floeshape constant attribution and kice [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
 
 ## 
