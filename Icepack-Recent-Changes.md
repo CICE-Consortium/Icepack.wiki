@@ -36,6 +36,7 @@ By:  T. Craig
 
 **Documentation**
 
+* Update version number to 1.5.0 [#507](https://github.com/CICE-Consortium/Icepack/pull/507)
 * Update documentation for adding a tracer and the tutorial [#493](https://github.com/CICE-Consortium/Icepack/pull/493)
 * Update comments associated with floeshape constant attribution and kice [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
