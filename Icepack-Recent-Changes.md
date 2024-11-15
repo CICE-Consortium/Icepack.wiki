@@ -26,12 +26,12 @@ By:  T. Craig
 **Enhancements**
 
 * Alternative congelation formulation following Plante et al. 2024 [#494](https://github.com/CICE-Consortium/Icepack/pull/494)
+* Make dsnow and dsnown optional in icepack_step_therm1 [#506](https://github.com/CICE-Consortium/Icepack/pull/506)
 * Rename two public Icepack subroutines.  Backward compatibility was maintained but we urge users to update their drivers to use the new names.  [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
     * use icepack_therm_shared  , only: icepack_init_thermo => icepack_init_salinity 
     * use icepack_therm_shared  , only: icepack_init_trcr => icepack_init_enthalpy 
 * Store static FSD information in Icepack rather than passing it through argument lists; remove fside [#495](https://github.com/CICE-Consortium/Icepack/pull/495)
 * Update timeseries script plot fonts and titles, add run_testoutput script [#490](https://github.com/CICE-Consortium/Icepack/pull/490)
-* Make dsnow and dsnown optional in icepack_step_therm1 [#506](https://github.com/CICE-Consortium/Icepack/pull/506)
 * Machine ports [#496](https://github.com/CICE-Consortium/Icepack/pull/496), [#501](https://github.com/CICE-Consortium/Icepack/pull/501), [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
 **Documentation**
