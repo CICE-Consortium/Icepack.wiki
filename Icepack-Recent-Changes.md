@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  7 Nov 2024
+Date of last update:  15 Nov 2024
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.4.1  (May 20, 2024)
 
@@ -30,6 +30,7 @@ By:  E. Hunke
     * use icepack_therm_shared  , only: icepack_init_trcr => icepack_init_enthalpy 
 * Store static FSD information in Icepack rather than passing it through argument lists; remove fside [#495](https://github.com/CICE-Consortium/Icepack/pull/495)
 * Update timeseries script plot fonts and titles, add run_testoutput script [#490](https://github.com/CICE-Consortium/Icepack/pull/490)
+* Make dsnow and dsnown optional in icepack_step_therm1 [#506](https://github.com/CICE-Consortium/Icepack/pull/506)
 * Machine ports [#496](https://github.com/CICE-Consortium/Icepack/pull/496), [#501](https://github.com/CICE-Consortium/Icepack/pull/501), [#502](https://github.com/CICE-Consortium/Icepack/pull/502)
 
 **Documentation**
