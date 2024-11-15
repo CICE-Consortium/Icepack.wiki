@@ -8,6 +8,7 @@ By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.4.1  (May 20, 2024)
 
+**NOTE: Several public Icepack interfaces have been changed.  This version is not backwards compatible with earlier versions of Icepack.**
 
 **Major Changes**
 
