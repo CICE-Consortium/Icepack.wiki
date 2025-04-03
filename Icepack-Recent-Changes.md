@@ -15,6 +15,7 @@ By:  E. Hunke
 
 * [#504](https://github.com/CICE-Consortium/Icepack/pull/504) Use freshwater density for ponds and correct pond area fractions. **Changes answers for mushy physics with level-ice or topo melt ponds.**
 * [#513](https://github.com/CICE-Consortium/Icepack/pull/513) Fix set_sfcflux argument order, which caused errors for models using calc_tsfc=.false.
+* [#519](https://github.com/CICE-Consortium/Icepack/pull/519) Fix negative silicate in ice BGC.
 
 **Enhancements**
 
