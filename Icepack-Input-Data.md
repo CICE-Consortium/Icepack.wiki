@@ -136,7 +136,7 @@ https://atmos.washington.edu/~bitz/column_model/
 
 https://atmos.washington.edu/~bitz/column_model/notes_forcing_data
 
-## Climatological:
+## _**Climatological:**_
 
 Monthly climatological atmospheric forcing are available, but are not a required file to download. These data are based on (Lindsay, 1998) and have default values representative of winter, spring and summer.
 
