@@ -48,13 +48,13 @@ File name | size | DOI and download link | compatible code versions | date added
     md5 $file
     ```
 
-### Naming standards
+### Naming Standards
 For any new files that will be added to the Icepack Input Data files, please note the following: 
 * File names must be unique from any other files in the archive. 
 * Existing forcing datasets will be updated only if there are errors found in the existing data. 
 * New forcing datasets will be added under `Icepack_data/forcing/` in a new directory.
 
-# Directory structure
+# Directory Structure
 
 An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz files. You will need to extract the data from the downloaded *tar.gz files or drop the data into the appropriate directory manually.
 
@@ -82,7 +82,7 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
            open_clos_lindsay.dat
 ```
 
-# Description of Tar file
+# Description of the Input Datasets
 
 Icepack requires near surface atmospheric data at a single point. The required fields to force Icepack include: downwelling longwave and shortwave radiative fluxes, latent and sensible heat fluxes, precipitation rate, and near surface potential temperature and specific humidity. Additionally, some forcing data are available for ocean or biogeochemical forcing. Forcing fields that are unavailable in a chosen data file take default values for the season set in namelist. 
 
@@ -113,7 +113,7 @@ _National Centers for Environmental Information. World Ocean Atlas Version 2. Na
 ## _**MDF:**_
 MOSAiC atmosphere and ocean forcing data is available for 'drift1' (October 2019-July 2020) in netCDF format.  A detailed description and reference is available at
 
-_David Clemens-Sewall, Christopher Cox, Kirstin Schulz, Ian Raphael, Ola Persson, Matthew Shupe, & Madison Smith. (2025). Merged Datasets for the Multidisciplinary drifting Observatory for the Study of Arctic Climate (MOSAiC) Central Observatory in the Arctic Ocean (2019-2020) version 2. Arctic Data Center. [doi:10.18739/A2WD3Q35Z](https://doi.org/10.18739/A2WD3Q35Z).
+_David Clemens-Sewall, Christopher Cox, Kirstin Schulz, Ian Raphael, Ola Persson, Matthew Shupe, & Madison Smith. (2025). Merged Datasets for the Multidisciplinary drifting Observatory for the Study of Arctic Climate (MOSAiC) Central Observatory in the Arctic Ocean (2019-2020) version 2. Arctic Data Center. [doi:10.18739/A2WD3Q35Z](https://doi.org/10.18739/A2WD3Q35Z)._
 
 ## _**NICE 2015:**_
 Atmospheric, oceanic, and biogeochemical forcing are available from the 2015 Norwegian Young Sea Ice Cruise (N-ICE) field experiment (Duarte and co-authors, 2017). The data correspond to the Weddell Sea (67.9S, 54W) from June 16, 2004 to December 31, 2004. The data correspond to the Arctic Ocean north of Svalbard along the N-ICE drift track (83N, 16E to 80N, 5E) from April 24, 2015 to June 6, 2015. 
