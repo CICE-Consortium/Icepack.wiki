@@ -10,8 +10,8 @@ A guide to the [directory structure](https://github.com/CICE-Consortium/Icepack/
 File name | size | DOI and download link | compatible code versions | date added(+)/ deprecated(-) | file description |
 ----|:---:|:---:|:---:|:---:|:---:|
 | All Icepack Forcing Data | 0.45 Mb | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3728287.svg)](https://doi.org/10.5281/zenodo.3728287) | All |  | [more info](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |
-| MOSAiC atm forcing data | 21 Mb | [DOI 10.18739/A2WD3Q35Z](https://arcticdata.io/catalog/view/doi%3A10.18739%2FA2WD3Q35Z#urn%3Auuid%3A0cf43016-dd25-4906-9cb2-035a5d48cd1f) | All | + Apr 1, 2025 | [more info](https://doi.org/10.18739/A2WD3Q35Z) |
-| MOSAiC ocn forcing data | 91 Kb | [DOI 10.18739/A2WD3Q35Z](https://arcticdata.io/catalog/view/doi%3A10.18739%2FA2WD3Q35Z#urn%3Auuid%3A711b94ef-d6ed-4ec0-a47d-08ae106034e2) | All | + Apr 1, 2025 | [more info](https://doi.org/10.18739/A2WD3Q35Z) |
+| MOSAiC atm forcing data | 21 Mb | [DOI 10.18739/A2WD3Q35Z](https://arcticdata.io/catalog/view/doi%3A10.18739%2FA2WD3Q35Z#urn%3Auuid%3A0cf43016-dd25-4906-9cb2-035a5d48cd1f) | All | +Apr,2025 | [more info](https://doi.org/10.18739/A2WD3Q35Z) |
+| MOSAiC ocn forcing data | 91 Kb | [DOI 10.18739/A2WD3Q35Z](https://arcticdata.io/catalog/view/doi%3A10.18739%2FA2WD3Q35Z#urn%3Auuid%3A711b94ef-d6ed-4ec0-a47d-08ae106034e2) | All | +Apr,2025 | [more info](https://doi.org/10.18739/A2WD3Q35Z) |
 <!---| OLD FTP LINK: All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data-20200326.tar.gz) |  | All | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |--->
 
 ### Downloading data from Zenodo
