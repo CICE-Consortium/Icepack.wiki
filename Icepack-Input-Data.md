@@ -1,8 +1,8 @@
 # Forcing Data
 
-The near surface data required for testing Icepack at a single point have been published on Zenodo and can be found at the path listed for each dataset. Details about each dataset can be found at the link following the Zenodo DOI.
+The near surface data required for testing Icepack at a single point have been published on Zenodo and can be found at the path listed for each dataset. Details about each dataset can be found at the link following the Zenodo DOI.  The MOSAiC forcing dataset has been published at the NSF Arctic Data Center and is also described below.
 
-The ASCII files provided contain various atmospheric and/or oceanic forcing fields. Some netCDF files (with metadata) are also available but netCDF is not yet implemented in the Icepack driver. The data files available below are designed only for testing the code, not for use in production runs or as observational data. Please do not publish results based on these data sets. Specific instructions for setting up standard tests (e.g. regression, restart) are in the User's Guide section of the documentation.
+Most Icepack forcing files are ASCII data and contain various atmospheric and/or oceanic forcing fields. The MOSAiC forcing files are netCDF. The data files available below are designed primarily for testing the code, not necessarily for use in production runs or as observational data. Please do not publish results based on these data sets. Specific instructions for setting up standard tests (e.g. regression, restart) are in the User's Guide section of the documentation.
 
 A guide to the [directory structure](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#directory-structure) of the Icepack input data is also available. Tar files provided below will automatically unpack with this structure.
 
@@ -14,7 +14,7 @@ File name | size | DOI and download link | compatible code versions | date added
 | MOSAiC ocn forcing data | 91 Kb | [DOI 10.18739/A2WD3Q35Z](https://arcticdata.io/catalog/view/doi%3A10.18739%2FA2WD3Q35Z#urn%3Auuid%3A711b94ef-d6ed-4ec0-a47d-08ae106034e2) | Icepack1.5.1+ | +Apr,2025 | [more info](https://doi.org/10.18739/A2WD3Q35Z) |
 <!---| OLD FTP LINK: All Icepack Forcing Data | 0.45 Mb | [File](ftp://ftp.cgd.ucar.edu/archive/Model-Data/CICE/Icepack_data-20200326.tar.gz) |  | All | [link](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data#description-of-tar-file) |--->
 
-### Downloading data from Zenodo
+### Downloading Data
 1. Click on the DOI link from the [file availability table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data#file-availability).
 2. Find the file you want to download.
 3. Download the file
@@ -56,7 +56,7 @@ For any new files that will be added to the Icepack Input Data files, please not
 
 # Directory structure
 
-An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz files. You will need to extract the data from the downloaded *tar.gz files.
+An example of how testing data is organized follows. We recommend setting up a similar path structure. You will need to set up your own 'inputdata' path, but the organization of the Icepack_data top level directory should follow the structure below and should automatically unpack as so from the ftp's *.tar.gz files. You will need to extract the data from the downloaded *tar.gz files or drop the data into the appropriate directory manually.
 
 ```
 inputdata = '/glade/p/cesm/pcwg_dev/'  
@@ -70,6 +70,9 @@ inputdata = '/glade/p/cesm/pcwg_dev/'
            ISPOL_atm_forcing.txt
            nutrients_daily_ISPOL_WOA_field3.txt
            pop_frc.gx1v3.051202_but_hblt_from_010815_ispol.txt
+         MDF/
+           MOSAiC_atm_drift1_precip_MDF_20191015_20200731.nc
+           MOSAiC_ocn_drift1_MDF_20191006_20200731.nc
          NICE_2015/            
            NICE_atm_forcing_05092018.txt
            NICE_atm_forcing.txt
@@ -106,6 +109,11 @@ Biogeochemical forcing fields are available from the World Ocean Atlas (NCEP, 20
 _N. Jeffery and E.C. Hunke. Modeling the winter-spring transition of first-year ice in the western Weddell Sea. J. Geophys. Res. Oceans, 119:5891–5920, 2014. URL: http://dx.doi.org/10.1002/2013JC009634_
 
 _National Centers for Environmental Information. World Ocean Atlas Version 2. Natl. Ocn. and Atm. Admin, 2013. URL: https://www.nodc.noaa.gov/OC5/woa13/._
+
+## _**MDF:**_
+MOSAiC atmosphere and ocean forcing data is available for 'drift1' (October 2019-July 2020) in netCDF format.  A detailed description and reference is available at
+
+_David Clemens-Sewall, Christopher Cox, Kirstin Schulz, Ian Raphael, Ola Persson, Matthew Shupe, & Madison Smith. (2025). Merged Datasets for the Multidisciplinary drifting Observatory for the Study of Arctic Climate (MOSAiC) Central Observatory in the Arctic Ocean (2019-2020) version 2. Arctic Data Center. [doi:10.18739/A2WD3Q35Z](https://doi.org/10.18739/A2WD3Q35Z).
 
 ## _**NICE 2015:**_
 Atmospheric, oceanic, and biogeochemical forcing are available from the 2015 Norwegian Young Sea Ice Cruise (N-ICE) field experiment (Duarte and co-authors, 2017). The data correspond to the Weddell Sea (67.9S, 54W) from June 16, 2004 to December 31, 2004. The data correspond to the Arctic Ocean north of Svalbard along the N-ICE drift track (83N, 16E to 80N, 5E) from April 24, 2015 to June 6, 2015. 
