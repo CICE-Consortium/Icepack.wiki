@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  3 April 2025
+Date of last update:  5 May 2025
 
 By:  E. Hunke
 
@@ -21,6 +21,7 @@ By:  E. Hunke
 
 * [#509](https://github.com/CICE-Consortium/Icepack/pull/509) Update Permutter port 
 * [#510](https://github.com/CICE-Consortium/Icepack/pull/510) Update derecho gnu, add code coverage capability via lcov
+* [#519](https://github.com/CICE-Consortium/Icepack/pull/519) Complete deprecation of zsalinity
 
 **Documentation**
 
