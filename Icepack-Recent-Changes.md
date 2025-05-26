@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  5 May 2025
+Date of last update:  25 May 2025
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.5.0  (Nov 19, 2024)
 
@@ -25,7 +25,7 @@ By:  E. Hunke
 
 **Documentation**
 
-* [#514](https://github.com/CICE-Consortium/Icepack/pull/514) Update copyright to 2025
+* [#514](https://github.com/CICE-Consortium/Icepack/pull/514) Update copyright and License
 
 ## 
 
