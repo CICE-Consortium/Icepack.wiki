@@ -21,11 +21,13 @@ By:  T. Craig
 
 * [#509](https://github.com/CICE-Consortium/Icepack/pull/509) Update Permutter port 
 * [#510](https://github.com/CICE-Consortium/Icepack/pull/510) Update derecho gnu, add code coverage capability via lcov
-* [#519](https://github.com/CICE-Consortium/Icepack/pull/519) Complete deprecation of zsalinity
+* [#500](https://github.com/CICE-Consortium/Icepack/pull/500) Add MDF/Mosaic forcing options.  Add several new icepack namelist including hi_init_slab, hsno_init_slab, hbar_init_itd, hsno_init_itd, sst_init, sss_fixed, qdp_fixed, hmix_fixed, and precalc_forc.  Several migrate model defaults to namelist while precalc_forc modifies the forcing methods.
+* [#521](https://github.com/CICE-Consortium/Icepack/pull/521) Complete deprecation of zsalinity
+* [#523](https://github.com/CICE-Consortium/Icepack/pull/523) Update set_version_number.csh to include automatic updates to the zenodo file, .zenodo.json.
 
 **Documentation**
 
-* [#514](https://github.com/CICE-Consortium/Icepack/pull/514) Update copyright and License
+* [#514](https://github.com/CICE-Consortium/Icepack/pull/514), [#522](https://github.com/CICE-Consortium/Icepack/pull/522), [#524](https://github.com/CICE-Consortium/Icepack/pull/524) Update Copyright, Distribution Policy, and License
 
 ## 
 
