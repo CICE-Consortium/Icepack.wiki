@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  10 June 2025
+Date of last update:  8 July 2025
 
 By:  E. Hunke
 
@@ -25,6 +25,7 @@ By:  E. Hunke
 * [#510](https://github.com/CICE-Consortium/Icepack/pull/510) Update derecho gnu, add code coverage capability via lcov
 * [#521](https://github.com/CICE-Consortium/Icepack/pull/521) Complete deprecation of zsalinity
 * [#523](https://github.com/CICE-Consortium/Icepack/pull/523) Update set_version_number.csh to include automatic updates to the zenodo file, .zenodo.json.
+* [#518](https://github.com/CICE-Consortium/Icepack/pull/518) [#526](https://github.com/CICE-Consortium/Icepack/pull/526) Add a semi-implicit thermodynamic coupling option, enforce mass and energy conservation for sublimation and deposition, and enable photosynthetic radiation, as needed for the GEOS model.
 
 **Documentation**
 
