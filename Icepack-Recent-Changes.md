@@ -12,7 +12,7 @@ By:  E. Hunke
 **Major Changes**
 
 * [#500](https://github.com/CICE-Consortium/Icepack/pull/500) Add MDF/Mosaic forcing options.  Add several new icepack namelist including hi_init_slab, hsno_init_slab, hbar_init_itd, hsno_init_itd, sst_init, sss_fixed, qdp_fixed, hmix_fixed, and precalc_forc.  Several migrate model defaults to namelist while precalc_forc modifies the forcing methods.
-* [#515](https://github.com/CICE-Consortium/Icepack/pull/515) Add a new, sea-level pond scheme
+* [#515](https://github.com/CICE-Consortium/Icepack/pull/515), [#530](https://github.com/CICE-Consortium/Icepack/pull/530) Add a new, sea-level pond scheme
 
 **Bug fixes**
 
