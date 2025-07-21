@@ -11,13 +11,12 @@ conda activate icepack
 
 The standalone Icepack runs 4 different columns (full_ITD, icefree, land, and slab) by default.  Each column uses the same namelist and forcing but different lon/lat locations and different initial conditions.  The log files and "full-ITD" plots from this run are attached below.
 
-[icepack.bldlog.250721-130105.txt](https://github.com/user-attachments/files/21354862/icepack.bldlog.250721-130105.txt)
-[icepack.runlog.250721-130452.txt](https://github.com/user-attachments/files/21354863/icepack.runlog.250721-130452.txt)
-
-[ice_diag.full_ITD.250721-130452.txt](https://github.com/user-attachments/files/21354867/ice_diag.full_ITD.250721-130452.txt)
-[ice_diag.icefree.250721-130452.txt](https://github.com/user-attachments/files/21354869/ice_diag.icefree.250721-130452.txt)
-[ice_diag.land.250721-130452.txt](https://github.com/user-attachments/files/21354870/ice_diag.land.250721-130452.txt)
-[ice_diag.slab.250721-130452.txt](https://github.com/user-attachments/files/21354871/ice_diag.slab.250721-130452.txt)
+[icepack.bldlog.250721-130105.txt](https://github.com/user-attachments/files/21354862/icepack.bldlog.250721-130105.txt)<br>
+[icepack.runlog.250721-130452.txt](https://github.com/user-attachments/files/21354863/icepack.runlog.250721-130452.txt)<br>
+[ice_diag.full_ITD.250721-130452.txt](https://github.com/user-attachments/files/21354867/ice_diag.full_ITD.250721-130452.txt)<br>
+[ice_diag.icefree.250721-130452.txt](https://github.com/user-attachments/files/21354869/ice_diag.icefree.250721-130452.txt)<br>
+[ice_diag.land.250721-130452.txt](https://github.com/user-attachments/files/21354870/ice_diag.land.250721-130452.txt)<br>
+[ice_diag.slab.250721-130452.txt](https://github.com/user-attachments/files/21354871/ice_diag.slab.250721-130452.txt)<br>
 
 ![ice_diag full_ITD 250721-130452_area_fraction](https://github.com/user-attachments/assets/cdc21d5e-155e-437e-8642-0d35e825a74c)
 ![ice_diag full_ITD 250721-130452_avg_ice_thickness](https://github.com/user-attachments/assets/607dc1b5-07ce-4f81-84ea-fd335b044114)
