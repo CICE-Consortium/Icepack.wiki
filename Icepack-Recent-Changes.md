@@ -2,9 +2,9 @@
  
 ## 
 
-Date of last update:  17 July 2025
+Date of last update:  21 July 2025
 
-By:  E. Hunke
+By:  T. Craig
 
 [Last numbered release](https://github.com/CICE-Consortium/Icepack/releases): Icepack v1.5.0  (Nov 19, 2024)
 
@@ -34,6 +34,7 @@ By:  E. Hunke
 * [#514](https://github.com/CICE-Consortium/Icepack/pull/514), [#522](https://github.com/CICE-Consortium/Icepack/pull/522), [#524](https://github.com/CICE-Consortium/Icepack/pull/524) Update Copyright, Distribution Policy, and License
 * [#524](https://github.com/CICE-Consortium/Icepack/pull/524) Update version to Icepack1.5.1
 * [#525](https://github.com/CICE-Consortium/Icepack/pull/525) Rename attribute in history output for proleptic gregorian calendars
+* [#531](https://github.com/CICE-Consortium/Icepack/pull/531) Update zenodo author list
 
 ## 
 
