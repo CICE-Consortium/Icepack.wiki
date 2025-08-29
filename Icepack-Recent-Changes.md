@@ -15,14 +15,14 @@ By:  T. Craig
 
 **Enhancements**
 
-* [#536](https://github.com/CICE-Consortium/Icepack/pull/536) Update zap_small_areas, add checks on vicen and vsnon
 * [#532](https://github.com/CICE-Consortium/Icepack/pull/532) Fix NAG compiler complaints about kind=8 type 
+* [#536](https://github.com/CICE-Consortium/Icepack/pull/536) Update zap_small_areas, add checks on vicen and vsnon, **This may change answers to roundoff, but testing suggests it's relatively rare.**
 
 **Documentation**
 
+* [#533](https://github.com/CICE-Consortium/Icepack/pull/533), [#534](https://github.com/CICE-Consortium/Icepack/pull/534) Update json template for zenodo documentation
 * [#537](https://github.com/CICE-Consortium/Icepack/pull/537), [#538](https://github.com/CICE-Consortium/Icepack/pull/538) Update Copyright
 * [#537](https://github.com/CICE-Consortium/Icepack/pull/537) Update release version
-* [#533](https://github.com/CICE-Consortium/Icepack/pull/533), [#534](https://github.com/CICE-Consortium/Icepack/pull/534) Update json template for zenodo documentation
 
 
 ## 
