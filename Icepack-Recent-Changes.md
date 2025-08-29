@@ -15,7 +15,7 @@ By:  T. Craig
 
 **Enhancements**
 
-Fix NAG compiler complaints about kind=8 type [https://github.com/CICE-Consortium/Icepack/pull/532]
+[#532][https://github.com/CICE-Consortium/Icepack/pull/532] Fix NAG compiler complaints about kind=8 type 
 
 **Documentation**
 
