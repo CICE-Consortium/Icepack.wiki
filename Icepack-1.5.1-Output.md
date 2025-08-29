@@ -1,4 +1,4 @@
-This sample output allows users to verify their port.  These results are created from Icepack1.4.1 by running
+This sample output allows users to verify their port.  These results are created from Icepack1.5.1 by running
 
 ```
 ./icepack.setup -m derecho -e intel --case basecase -s diag1,run1year
