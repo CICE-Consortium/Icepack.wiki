@@ -11,13 +11,15 @@ conda activate icepack
 
 The standalone Icepack runs 4 different columns (full_ITD, icefree, land, and slab) by default.  Each column uses the same namelist and forcing but different lon/lat locations and different initial conditions.  The log files and "full-ITD" plots from this run are attached below.
 
-[icepack.bldlog.250829-025744.txt](https://github.com/user-attachments/files/22043548/icepack.bldlog.250829-025744.txt)
-[icepack.runlog.250829-025829.txt](https://github.com/user-attachments/files/22043549/icepack.runlog.250829-025829.txt)
-[ice_diag.full_ITD.250829-025829.txt](https://github.com/user-attachments/files/22043556/ice_diag.full_ITD.250829-025829.txt)
-[ice_diag.icefree.250829-025829.txt](https://github.com/user-attachments/files/22043560/ice_diag.icefree.250829-025829.txt)
-[ice_diag.land.250829-025829.txt](https://github.com/user-attachments/files/22043562/ice_diag.land.250829-025829.txt)
-[ice_diag.slab.250829-025829.txt](https://github.com/user-attachments/files/22043566/ice_diag.slab.250829-025829.txt)
-<img width="1920" height="960" alt="ice_diag full_ITD 250829-025829_area_fraction" src="https://github.com/user-attachments/assets/ebf722c7-a67f-4320-8b93-628a8a70619d" />
+[icepack.bldlog.250829-025744.txt](https://github.com/user-attachments/files/22043548/icepack.bldlog.250829-025744.txt)<br>
+[icepack.runlog.250829-025829.txt](https://github.com/user-attachments/files/22043549/icepack.runlog.250829-025829.txt)<br>
+[ice_diag.full_ITD.250829-025829.txt](https://github.com/user-attachments/files/22043556/ice_diag.full_ITD.250829-025829.txt)<br>
+[ice_diag.icefree.250829-025829.txt](https://github.com/user-attachments/files/22043560/ice_diag.icefree.250829-025829.txt)<br>
+[ice_diag.land.250829-025829.txt](https://github.com/user-attachments/files/22043562/ice_diag.land.250829-025829.txt)<br>
+[ice_diag.slab.250829-025829.txt](https://github.com/user-attachments/files/22043566/ice_diag.slab.250829-025829.txt)<br>
+
+![ice_diag full_ITD 250829-025829_area_fraction](https://github.com/user-attachments/assets/ebf722c7-a67f-4320-8b93-628a8a70619d)
+
 <img width="1920" height="960" alt="ice_diag full_ITD 250829-025829_avg_ice_thickness" src="https://github.com/user-attachments/assets/34ac56ab-3579-4e6e-8438-9b132368f420" />
 <img width="1920" height="960" alt="ice_diag full_ITD 250829-025829_avg_snow_depth" src="https://github.com/user-attachments/assets/51e56e56-4d09-47cd-a555-8d2604d90708" />
 <img width="1920" height="960" alt="ice_diag full_ITD 250829-025829_air_temperature" src="https://github.com/user-attachments/assets/f252fed0-e9e0-40b8-97b6-5b70d8a8670d" />
