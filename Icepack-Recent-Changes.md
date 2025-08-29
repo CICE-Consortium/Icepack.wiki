@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  21 July 2025
+Date of last update:  29 Aug 2025
 
 By:  T. Craig
 
@@ -14,6 +14,8 @@ By:  T. Craig
 **Bug fixes**
 
 **Enhancements**
+
+Fix NAG compiler complaints about kind=8 type (https://github.com/CICE-Consortium/Icepack/pull/532)
 
 **Documentation**
 
