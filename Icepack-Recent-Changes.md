@@ -26,5 +26,14 @@ By:  T. Craig
 * [#549](https://github.com/CICE-Consortium/Icepack/pull/549) Update and clarify uv and par radiation descriptions in code comments and documentation
 * [#547](https://github.com/CICE-Consortium/Icepack/pull/547) Fix typo in documentation
 
+Summary of Icepack interface changes
+* icepack_parameters
+  * Add weight_height_type
+  * Add itd_area_min, itd_mass_min
+* icepack_step_therm2
+  * Remove dwavefreq (was optional)
+* icepack_step_wavefrac
+  * Remove wave_spec_type (set in icepack_parameters)
+  * Add wave_height optional argument
 ## 
 
