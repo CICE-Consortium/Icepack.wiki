@@ -26,7 +26,7 @@ By:  T. Craig
 * [#549](https://github.com/CICE-Consortium/Icepack/pull/549) Update and clarify uv and par radiation descriptions in code comments and documentation
 * [#547](https://github.com/CICE-Consortium/Icepack/pull/547) Fix typo in documentation
 
-Summary of Icepack interface changes
+**Summary of Icepack interface changes**
 * icepack_parameters
   * Add weight_height_type
   * Add itd_area_min, itd_mass_min
