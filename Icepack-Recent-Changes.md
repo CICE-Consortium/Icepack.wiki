@@ -28,12 +28,12 @@ By:  T. Craig
 
 **Summary of Icepack interface changes**
 * icepack_parameters
-  * Add weight_height_type
-  * Add itd_area_min, itd_mass_min
+  * Add weight_height_type (optional)
+  * Add itd_area_min, itd_mass_min (optional)
 * icepack_step_therm2
   * Remove dwavefreq (was optional)
 * icepack_step_wavefrac
-  * Remove wave_spec_type (set in icepack_parameters)
-  * Add wave_height optional argument
+  * Remove wave_spec_type (redundant, set in icepack_parameters)
+  * Add wave_height (optional)
 ## 
 
