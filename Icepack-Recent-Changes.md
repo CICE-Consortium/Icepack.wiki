@@ -14,6 +14,10 @@ By:  T. Craig
 **Bug fixes**
 
 **Enhancements**
+* [#543](https://github.com/CICE-Consortium/Icepack/pull/543) Update residual ice zapping, add namelist to control thresholds **This changes answers**
+* [#542](https://github.com/CICE-Consortium/Icepack/pull/542) Update Tsnice computation, changes history output for f_sitempsnic.
+* [#541](https://github.com/CICE-Consortium/Icepack/pull/541) Update automated check for job completion for test suites 
+* [#539](https://github.com/CICE-Consortium/Icepack/pull/539) Removed some unused code, updated information about conda installation on Mac.
 
 **Documentation**
 
