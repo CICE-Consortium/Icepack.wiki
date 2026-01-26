@@ -18,7 +18,7 @@ By:  T. Craig
 
 **Enhancements**
 
-* [#545](https://github.com/CICE-Consortium/Icepack/pull/545) Add option for externally generated significant wave height.  **Some of the Icepack interfaces have been updated, this is not backwards compatible for call to subroutine icepack_step_wavefracture and may not be backwards compatible for calls to icepack_step_therm2**
+* [#545](https://github.com/CICE-Consortium/Icepack/pull/545) Add option for externally generated significant wave height.  **Some of the Icepack interfaces have been updated, this is not backwards compatible for calls to subroutine icepack_step_wavefracture and may not be backwards compatible for calls to icepack_step_therm2**
 * [#541](https://github.com/CICE-Consortium/Icepack/pull/541) Update automated check for job completion for test suites 
 * [#539](https://github.com/CICE-Consortium/Icepack/pull/539) Removed some unused code, updated information about conda installation on Mac.
 
