@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  23 Jan 2026
+Date of last update:  28 Jan 2026
 
 By:  T. Craig
 
@@ -10,11 +10,11 @@ By:  T. Craig
 
 
 **Major Changes**
-* [#543](https://github.com/CICE-Consortium/Icepack/pull/543) Update residual ice zapping, add namelist to control thresholds. **This changes answers**
+* [#543](https://github.com/CICE-Consortium/Icepack/pull/543) Update residual ice zapping, add namelist to control thresholds. **THIS CHANGES ANSWERS**
 
 **Bug fixes**
 
-* [#552](https://github.com/CICE-Consortium/Icepack/pull/552) Enforce minimum snow grain radius **This changes answer for snow and bgc configurations**
+* [#552](https://github.com/CICE-Consortium/Icepack/pull/552) Enforce minimum snow grain radius **THIS CHANGES ANSWERS for snow and bgc configurations**
 * [#542](https://github.com/CICE-Consortium/Icepack/pull/542) Update Tsnice computation, changes history output for f_sitempsnic.
 
 **Enhancements**
