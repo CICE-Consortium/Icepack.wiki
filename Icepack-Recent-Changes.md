@@ -14,6 +14,7 @@ By:  T. Craig
 
 **Bug fixes**
 
+* [#552](https://github.com/CICE-Consortium/Icepack/pull/552) Enforce minimum snow grain radius **This changes answer for snow and bgc configurations**
 * [#542](https://github.com/CICE-Consortium/Icepack/pull/542) Update Tsnice computation, changes history output for f_sitempsnic.
 
 **Enhancements**
