@@ -2,7 +2,7 @@
  
 ## 
 
-Date of last update:  9 Mar 2026
+Date of last update:  24 Apr 2026
 
 By:  E. Hunke
 
@@ -12,14 +12,15 @@ By:  E. Hunke
 **Major Changes**
 
 **Bug fixes**
-* enforce minimum snow grain radius [#552](https://github.com/CICE-Consortium/Icepack/pull/552)
+* Enforce minimum snow grain radius [#552](https://github.com/CICE-Consortium/Icepack/pull/552)
 * Update job checking implementation [#554](https://github.com/CICE-Consortium/Icepack/pull/554)
 
 **Enhancements**
 
 
 **Documentation**
-* update .zenodo.json author list [#553](https://github.com/CICE-Consortium/Icepack/pull/553)
+* Update .zenodo.json author list [#553](https://github.com/CICE-Consortium/Icepack/pull/553)
+* Update snwredist documentation [#560](https://github.com/CICE-Consortium/Icepack/pull/560)
 
 **Summary of Icepack interface changes**
 
